@@ -1,0 +1,11 @@
+{
+  "name": "previsoes",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Tracker local das previsões Vicente vs Migas (Liga Portugal e Premier League)",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node tools/seed-2025-26.js"
+  }
+}

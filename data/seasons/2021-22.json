@@ -1,0 +1,4997 @@
+{
+ "id": "2021-22",
+ "label": "2021/22",
+ "cupBonus": -2,
+ "players": [
+  {
+   "id": "vicente",
+   "name": "Vicente",
+   "color": "#38bdf8"
+  },
+  {
+   "id": "migas",
+   "name": "Migas",
+   "color": "#facc15"
+  }
+ ],
+ "leagues": {
+  "pt": {
+   "teams": [
+    "Arouca",
+    "Belenenses",
+    "Benfica",
+    "Boavista",
+    "Estoril",
+    "Famalicao",
+    "Gil Vicente",
+    "Guimaraes",
+    "Maritimo",
+    "Moreirense",
+    "Pacos Ferreira",
+    "Portimonense",
+    "Porto",
+    "Santa Clara",
+    "Sp Braga",
+    "Sp Lisbon",
+    "Tondela",
+    "Vizela"
+   ],
+   "matches": [
+    {
+     "date": "2021-08-06",
+     "home": "Sp Lisbon",
+     "away": "Vizela",
+     "hg": 3,
+     "ag": 0
+    },
+    {
+     "date": "2021-08-07",
+     "home": "Arouca",
+     "away": "Estoril",
+     "hg": 0,
+     "ag": 2
+    },
+    {
+     "date": "2021-08-07",
+     "home": "Moreirense",
+     "away": "Benfica",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2021-08-07",
+     "home": "Maritimo",
+     "away": "Sp Braga",
+     "hg": 0,
+     "ag": 2
+    },
+    {
+     "date": "2021-08-08",
+     "home": "Guimaraes",
+     "away": "Portimonense",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2021-08-08",
+     "home": "Tondela",
+     "away": "Santa Clara",
+     "hg": 3,
+     "ag": 0
+    },
+    {
+     "date": "2021-08-08",
+     "home": "Porto",
+     "away": "Belenenses",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2021-08-08",
+     "home": "Pacos Ferreira",
+     "away": "Famalicao",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2021-08-09",
+     "home": "Gil Vicente",
+     "away": "Boavista",
+     "hg": 3,
+     "ag": 0
+    },
+    {
+     "date": "2021-08-13",
+     "home": "Estoril",
+     "away": "Guimaraes",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2021-08-14",
+     "home": "Vizela",
+     "away": "Tondela",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2021-08-14",
+     "home": "Benfica",
+     "away": "Arouca",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2021-08-14",
+     "home": "Sp Braga",
+     "away": "Sp Lisbon",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2021-08-15",
+     "home": "Portimonense",
+     "away": "Gil Vicente",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2021-08-15",
+     "home": "Famalicao",
+     "away": "Porto",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2021-08-15",
+     "home": "Santa Clara",
+     "away": "Moreirense",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2021-08-16",
+     "home": "Boavista",
+     "away": "Pacos Ferreira",
+     "hg": 3,
+     "ag": 0
+    },
+    {
+     "date": "2021-08-16",
+     "home": "Belenenses",
+     "away": "Maritimo",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2021-08-20",
+     "home": "Arouca",
+     "away": "Famalicao",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2021-08-20",
+     "home": "Moreirense",
+     "away": "Sp Braga",
+     "hg": 2,
+     "ag": 3
+    },
+    {
+     "date": "2021-08-21",
+     "home": "Gil Vicente",
+     "away": "Benfica",
+     "hg": 0,
+     "ag": 2
+    },
+    {
+     "date": "2021-08-21",
+     "home": "Sp Lisbon",
+     "away": "Belenenses",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2021-08-22",
+     "home": "Tondela",
+     "away": "Portimonense",
+     "hg": 0,
+     "ag": 3
+    },
+    {
+     "date": "2021-08-22",
+     "home": "Maritimo",
+     "away": "Porto",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2021-08-22",
+     "home": "Guimaraes",
+     "away": "Vizela",
+     "hg": 4,
+     "ag": 0
+    },
+    {
+     "date": "2021-08-23",
+     "home": "Pacos Ferreira",
+     "away": "Estoril",
+     "hg": 1,
+     "ag": 3
+    },
+    {
+     "date": "2021-08-23",
+     "home": "Boavista",
+     "away": "Santa Clara",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2021-08-27",
+     "home": "Belenenses",
+     "away": "Moreirense",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2021-08-27",
+     "home": "Estoril",
+     "away": "Maritimo",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2021-08-28",
+     "home": "Vizela",
+     "away": "Boavista",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2021-08-28",
+     "home": "Porto",
+     "away": "Arouca",
+     "hg": 3,
+     "ag": 0
+    },
+    {
+     "date": "2021-08-28",
+     "home": "Famalicao",
+     "away": "Sp Lisbon",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2021-08-29",
+     "home": "Benfica",
+     "away": "Tondela",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2021-08-29",
+     "home": "Sp Braga",
+     "away": "Guimaraes",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2021-08-29",
+     "home": "Portimonense",
+     "away": "Pacos Ferreira",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2021-08-29",
+     "home": "Santa Clara",
+     "away": "Gil Vicente",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2021-09-11",
+     "home": "Pacos Ferreira",
+     "away": "Sp Braga",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2021-09-11",
+     "home": "Santa Clara",
+     "away": "Benfica",
+     "hg": 0,
+     "ag": 5
+    },
+    {
+     "date": "2021-09-11",
+     "home": "Sp Lisbon",
+     "away": "Porto",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2021-09-12",
+     "home": "Moreirense",
+     "away": "Famalicao",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2021-09-12",
+     "home": "Boavista",
+     "away": "Portimonense",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2021-09-12",
+     "home": "Gil Vicente",
+     "away": "Vizela",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2021-09-12",
+     "home": "Guimaraes",
+     "away": "Belenenses",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2021-09-13",
+     "home": "Maritimo",
+     "away": "Arouca",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2021-09-13",
+     "home": "Tondela",
+     "away": "Estoril",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2021-09-17",
+     "home": "Portimonense",
+     "away": "Santa Clara",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2021-09-18",
+     "home": "Famalicao",
+     "away": "Maritimo",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2021-09-18",
+     "home": "Belenenses",
+     "away": "Gil Vicente",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2021-09-18",
+     "home": "Arouca",
+     "away": "Guimaraes",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2021-09-19",
+     "home": "Vizela",
+     "away": "Pacos Ferreira",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2021-09-19",
+     "home": "Porto",
+     "away": "Moreirense",
+     "hg": 5,
+     "ag": 0
+    },
+    {
+     "date": "2021-09-19",
+     "home": "Estoril",
+     "away": "Sp Lisbon",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2021-09-20",
+     "home": "Benfica",
+     "away": "Boavista",
+     "hg": 3,
+     "ag": 1
+    },
+    {
+     "date": "2021-09-20",
+     "home": "Sp Braga",
+     "away": "Tondela",
+     "hg": 3,
+     "ag": 1
+    },
+    {
+     "date": "2021-09-24",
+     "home": "Sp Lisbon",
+     "away": "Maritimo",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2021-09-24",
+     "home": "Gil Vicente",
+     "away": "Porto",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2021-09-25",
+     "home": "Moreirense",
+     "away": "Arouca",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2021-09-25",
+     "home": "Guimaraes",
+     "away": "Benfica",
+     "hg": 1,
+     "ag": 3
+    },
+    {
+     "date": "2021-09-25",
+     "home": "Tondela",
+     "away": "Famalicao",
+     "hg": 3,
+     "ag": 2
+    },
+    {
+     "date": "2021-09-26",
+     "home": "Santa Clara",
+     "away": "Sp Braga",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2021-09-26",
+     "home": "Portimonense",
+     "away": "Vizela",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2021-09-27",
+     "home": "Pacos Ferreira",
+     "away": "Belenenses",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2021-09-27",
+     "home": "Boavista",
+     "away": "Estoril",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2021-10-01",
+     "home": "Maritimo",
+     "away": "Moreirense",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2021-10-01",
+     "home": "Famalicao",
+     "away": "Guimaraes",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2021-10-02",
+     "home": "Vizela",
+     "away": "Santa Clara",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2021-10-02",
+     "home": "Porto",
+     "away": "Pacos Ferreira",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2021-10-02",
+     "home": "Arouca",
+     "away": "Sp Lisbon",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2021-10-03",
+     "home": "Belenenses",
+     "away": "Tondela",
+     "hg": 0,
+     "ag": 2
+    },
+    {
+     "date": "2021-10-03",
+     "home": "Benfica",
+     "away": "Portimonense",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2021-10-03",
+     "home": "Estoril",
+     "away": "Gil Vicente",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2021-10-03",
+     "home": "Sp Braga",
+     "away": "Boavista",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2021-10-22",
+     "home": "Guimaraes",
+     "away": "Maritimo",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2021-10-23",
+     "home": "Santa Clara",
+     "away": "Famalicao",
+     "hg": 0,
+     "ag": 2
+    },
+    {
+     "date": "2021-10-23",
+     "home": "Tondela",
+     "away": "Porto",
+     "hg": 1,
+     "ag": 3
+    },
+    {
+     "date": "2021-10-23",
+     "home": "Sp Lisbon",
+     "away": "Moreirense",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2021-10-24",
+     "home": "Pacos Ferreira",
+     "away": "Arouca",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2021-10-24",
+     "home": "Vizela",
+     "away": "Benfica",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2021-10-24",
+     "home": "Portimonense",
+     "away": "Estoril",
+     "hg": 0,
+     "ag": 2
+    },
+    {
+     "date": "2021-10-25",
+     "home": "Gil Vicente",
+     "away": "Sp Braga",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2021-10-25",
+     "home": "Boavista",
+     "away": "Belenenses",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2021-10-29",
+     "home": "Arouca",
+     "away": "Tondela",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2021-10-30",
+     "home": "Porto",
+     "away": "Boavista",
+     "hg": 4,
+     "ag": 1
+    },
+    {
+     "date": "2021-10-30",
+     "home": "Estoril",
+     "away": "Benfica",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2021-10-30",
+     "home": "Sp Lisbon",
+     "away": "Guimaraes",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2021-10-31",
+     "home": "Maritimo",
+     "away": "Gil Vicente",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2021-10-31",
+     "home": "Belenenses",
+     "away": "Santa Clara",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2021-10-31",
+     "home": "Famalicao",
+     "away": "Vizela",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2021-11-01",
+     "home": "Sp Braga",
+     "away": "Portimonense",
+     "hg": 3,
+     "ag": 0
+    },
+    {
+     "date": "2021-11-01",
+     "home": "Moreirense",
+     "away": "Pacos Ferreira",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2021-11-05",
+     "home": "Gil Vicente",
+     "away": "Arouca",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2021-11-05",
+     "home": "Boavista",
+     "away": "Famalicao",
+     "hg": 2,
+     "ag": 5
+    },
+    {
+     "date": "2021-11-06",
+     "home": "Vizela",
+     "away": "Estoril",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2021-11-06",
+     "home": "Portimonense",
+     "away": "Belenenses",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2021-11-06",
+     "home": "Guimaraes",
+     "away": "Moreirense",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2021-11-07",
+     "home": "Tondela",
+     "away": "Maritimo",
+     "hg": 4,
+     "ag": 2
+    },
+    {
+     "date": "2021-11-07",
+     "home": "Santa Clara",
+     "away": "Porto",
+     "hg": 0,
+     "ag": 3
+    },
+    {
+     "date": "2021-11-07",
+     "home": "Pacos Ferreira",
+     "away": "Sp Lisbon",
+     "hg": 0,
+     "ag": 2
+    },
+    {
+     "date": "2021-11-07",
+     "home": "Benfica",
+     "away": "Sp Braga",
+     "hg": 6,
+     "ag": 1
+    },
+    {
+     "date": "2021-11-26",
+     "home": "Moreirense",
+     "away": "Gil Vicente",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2021-11-27",
+     "home": "Famalicao",
+     "away": "Portimonense",
+     "hg": 0,
+     "ag": 3
+    },
+    {
+     "date": "2021-11-27",
+     "home": "Arouca",
+     "away": "Boavista",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2021-11-27",
+     "home": "Belenenses",
+     "away": "Benfica",
+     "hg": 0,
+     "ag": 7
+    },
+    {
+     "date": "2021-11-28",
+     "home": "Maritimo",
+     "away": "Pacos Ferreira",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2021-11-28",
+     "home": "Sp Lisbon",
+     "away": "Tondela",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2021-11-28",
+     "home": "Porto",
+     "away": "Guimaraes",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2021-11-29",
+     "home": "Estoril",
+     "away": "Santa Clara",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2021-11-30",
+     "home": "Sp Braga",
+     "away": "Vizela",
+     "hg": 4,
+     "ag": 1
+    },
+    {
+     "date": "2021-12-03",
+     "home": "Portimonense",
+     "away": "Porto",
+     "hg": 0,
+     "ag": 3
+    },
+    {
+     "date": "2021-12-03",
+     "home": "Benfica",
+     "away": "Sp Lisbon",
+     "hg": 1,
+     "ag": 3
+    },
+    {
+     "date": "2021-12-04",
+     "home": "Boavista",
+     "away": "Maritimo",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2021-12-04",
+     "home": "Pacos Ferreira",
+     "away": "Guimaraes",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2021-12-05",
+     "home": "Santa Clara",
+     "away": "Arouca",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2021-12-05",
+     "home": "Gil Vicente",
+     "away": "Famalicao",
+     "hg": 4,
+     "ag": 0
+    },
+    {
+     "date": "2021-12-05",
+     "home": "Sp Braga",
+     "away": "Estoril",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2021-12-10",
+     "home": "Pacos Ferreira",
+     "away": "Gil Vicente",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2021-12-11",
+     "home": "Maritimo",
+     "away": "Santa Clara",
+     "hg": 4,
+     "ag": 1
+    },
+    {
+     "date": "2021-12-11",
+     "home": "Guimaraes",
+     "away": "Tondela",
+     "hg": 5,
+     "ag": 2
+    },
+    {
+     "date": "2021-12-11",
+     "home": "Sp Lisbon",
+     "away": "Boavista",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2021-12-12",
+     "home": "Belenenses",
+     "away": "Estoril",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2021-12-12",
+     "home": "Moreirense",
+     "away": "Portimonense",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2021-12-12",
+     "home": "Famalicao",
+     "away": "Benfica",
+     "hg": 1,
+     "ag": 4
+    },
+    {
+     "date": "2021-12-12",
+     "home": "Porto",
+     "away": "Sp Braga",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2021-12-13",
+     "home": "Arouca",
+     "away": "Vizela",
+     "hg": 1,
+     "ag": 4
+    },
+    {
+     "date": "2021-12-17",
+     "home": "Santa Clara",
+     "away": "Guimaraes",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2021-12-17",
+     "home": "Estoril",
+     "away": "Famalicao",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2021-12-18",
+     "home": "Portimonense",
+     "away": "Arouca",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2021-12-18",
+     "home": "Tondela",
+     "away": "Pacos Ferreira",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2021-12-18",
+     "home": "Gil Vicente",
+     "away": "Sp Lisbon",
+     "hg": 0,
+     "ag": 3
+    },
+    {
+     "date": "2021-12-19",
+     "home": "Benfica",
+     "away": "Maritimo",
+     "hg": 7,
+     "ag": 1
+    },
+    {
+     "date": "2021-12-19",
+     "home": "Boavista",
+     "away": "Moreirense",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2021-12-19",
+     "home": "Vizela",
+     "away": "Porto",
+     "hg": 0,
+     "ag": 4
+    },
+    {
+     "date": "2021-12-19",
+     "home": "Sp Braga",
+     "away": "Belenenses",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2021-12-28",
+     "home": "Tondela",
+     "away": "Gil Vicente",
+     "hg": 0,
+     "ag": 3
+    },
+    {
+     "date": "2021-12-28",
+     "home": "Maritimo",
+     "away": "Vizela",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2021-12-28",
+     "home": "Moreirense",
+     "away": "Estoril",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2021-12-29",
+     "home": "Guimaraes",
+     "away": "Boavista",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2021-12-29",
+     "home": "Sp Lisbon",
+     "away": "Portimonense",
+     "hg": 3,
+     "ag": 2
+    },
+    {
+     "date": "2021-12-30",
+     "home": "Pacos Ferreira",
+     "away": "Santa Clara",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2021-12-30",
+     "home": "Arouca",
+     "away": "Sp Braga",
+     "hg": 0,
+     "ag": 6
+    },
+    {
+     "date": "2021-12-30",
+     "home": "Porto",
+     "away": "Benfica",
+     "hg": 3,
+     "ag": 1
+    },
+    {
+     "date": "2022-01-02",
+     "home": "Vizela",
+     "away": "Belenenses",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2022-01-03",
+     "home": "Tondela",
+     "away": "Moreirense",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2022-01-07",
+     "home": "Santa Clara",
+     "away": "Sp Lisbon",
+     "hg": 3,
+     "ag": 2
+    },
+    {
+     "date": "2022-01-08",
+     "home": "Vizela",
+     "away": "Moreirense",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2022-01-08",
+     "home": "Estoril",
+     "away": "Porto",
+     "hg": 2,
+     "ag": 3
+    },
+    {
+     "date": "2022-01-08",
+     "home": "Boavista",
+     "away": "Tondela",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-01-09",
+     "home": "Portimonense",
+     "away": "Maritimo",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2022-01-09",
+     "home": "Benfica",
+     "away": "Pacos Ferreira",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2022-01-09",
+     "home": "Sp Braga",
+     "away": "Famalicao",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2022-01-09",
+     "home": "Belenenses",
+     "away": "Arouca",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2022-01-10",
+     "home": "Gil Vicente",
+     "away": "Guimaraes",
+     "hg": 3,
+     "ag": 2
+    },
+    {
+     "date": "2022-01-13",
+     "home": "Famalicao",
+     "away": "Belenenses",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2022-01-15",
+     "home": "Boavista",
+     "away": "Gil Vicente",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-01-15",
+     "home": "Benfica",
+     "away": "Moreirense",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-01-15",
+     "home": "Sp Braga",
+     "away": "Maritimo",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2022-01-16",
+     "home": "Santa Clara",
+     "away": "Tondela",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2022-01-16",
+     "home": "Vizela",
+     "away": "Sp Lisbon",
+     "hg": 0,
+     "ag": 2
+    },
+    {
+     "date": "2022-01-16",
+     "home": "Famalicao",
+     "away": "Pacos Ferreira",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2022-01-16",
+     "home": "Belenenses",
+     "away": "Porto",
+     "hg": 1,
+     "ag": 4
+    },
+    {
+     "date": "2022-01-17",
+     "home": "Portimonense",
+     "away": "Guimaraes",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-01-21",
+     "home": "Arouca",
+     "away": "Benfica",
+     "hg": 0,
+     "ag": 2
+    },
+    {
+     "date": "2022-01-21",
+     "home": "Pacos Ferreira",
+     "away": "Boavista",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-01-22",
+     "home": "Moreirense",
+     "away": "Santa Clara",
+     "hg": 0,
+     "ag": 2
+    },
+    {
+     "date": "2022-01-22",
+     "home": "Tondela",
+     "away": "Vizela",
+     "hg": 2,
+     "ag": 3
+    },
+    {
+     "date": "2022-01-22",
+     "home": "Sp Lisbon",
+     "away": "Sp Braga",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2022-01-23",
+     "home": "Guimaraes",
+     "away": "Estoril",
+     "hg": 3,
+     "ag": 1
+    },
+    {
+     "date": "2022-01-23",
+     "home": "Maritimo",
+     "away": "Belenenses",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-01-23",
+     "home": "Gil Vicente",
+     "away": "Portimonense",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2022-01-23",
+     "home": "Porto",
+     "away": "Famalicao",
+     "hg": 3,
+     "ag": 1
+    },
+    {
+     "date": "2022-01-27",
+     "home": "Estoril",
+     "away": "Arouca",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2022-01-30",
+     "home": "Portimonense",
+     "away": "Tondela",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2022-01-30",
+     "home": "Vizela",
+     "away": "Guimaraes",
+     "hg": 3,
+     "ag": 2
+    },
+    {
+     "date": "2022-01-30",
+     "home": "Sp Braga",
+     "away": "Moreirense",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2022-01-30",
+     "home": "Porto",
+     "away": "Maritimo",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2022-01-31",
+     "home": "Estoril",
+     "away": "Pacos Ferreira",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2022-01-31",
+     "home": "Famalicao",
+     "away": "Arouca",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2022-02-01",
+     "home": "Santa Clara",
+     "away": "Boavista",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2022-02-02",
+     "home": "Benfica",
+     "away": "Gil Vicente",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2022-02-02",
+     "home": "Belenenses",
+     "away": "Sp Lisbon",
+     "hg": 1,
+     "ag": 4
+    },
+    {
+     "date": "2022-02-05",
+     "home": "Maritimo",
+     "away": "Estoril",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2022-02-05",
+     "home": "Pacos Ferreira",
+     "away": "Portimonense",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-02-05",
+     "home": "Guimaraes",
+     "away": "Sp Braga",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2022-02-06",
+     "home": "Boavista",
+     "away": "Vizela",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2022-02-06",
+     "home": "Gil Vicente",
+     "away": "Santa Clara",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2022-02-06",
+     "home": "Arouca",
+     "away": "Porto",
+     "hg": 0,
+     "ag": 2
+    },
+    {
+     "date": "2022-02-06",
+     "home": "Sp Lisbon",
+     "away": "Famalicao",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2022-02-07",
+     "home": "Tondela",
+     "away": "Benfica",
+     "hg": 1,
+     "ag": 3
+    },
+    {
+     "date": "2022-02-07",
+     "home": "Moreirense",
+     "away": "Belenenses",
+     "hg": 4,
+     "ag": 1
+    },
+    {
+     "date": "2022-02-11",
+     "home": "Porto",
+     "away": "Sp Lisbon",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2022-02-12",
+     "home": "Sp Braga",
+     "away": "Pacos Ferreira",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2022-02-12",
+     "home": "Benfica",
+     "away": "Santa Clara",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2022-02-12",
+     "home": "Portimonense",
+     "away": "Boavista",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-02-12",
+     "home": "Estoril",
+     "away": "Tondela",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2022-02-13",
+     "home": "Famalicao",
+     "away": "Moreirense",
+     "hg": 5,
+     "ag": 0
+    },
+    {
+     "date": "2022-02-13",
+     "home": "Belenenses",
+     "away": "Guimaraes",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2022-02-13",
+     "home": "Vizela",
+     "away": "Gil Vicente",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2022-02-14",
+     "home": "Arouca",
+     "away": "Maritimo",
+     "hg": 0,
+     "ag": 3
+    },
+    {
+     "date": "2022-02-18",
+     "home": "Boavista",
+     "away": "Benfica",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2022-02-19",
+     "home": "Gil Vicente",
+     "away": "Belenenses",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2022-02-19",
+     "home": "Pacos Ferreira",
+     "away": "Vizela",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2022-02-19",
+     "home": "Guimaraes",
+     "away": "Arouca",
+     "hg": 1,
+     "ag": 3
+    },
+    {
+     "date": "2022-02-20",
+     "home": "Maritimo",
+     "away": "Famalicao",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2022-02-20",
+     "home": "Sp Lisbon",
+     "away": "Estoril",
+     "hg": 3,
+     "ag": 0
+    },
+    {
+     "date": "2022-02-20",
+     "home": "Moreirense",
+     "away": "Porto",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2022-02-20",
+     "home": "Tondela",
+     "away": "Sp Braga",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2022-02-21",
+     "home": "Santa Clara",
+     "away": "Portimonense",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-02-25",
+     "home": "Belenenses",
+     "away": "Pacos Ferreira",
+     "hg": 0,
+     "ag": 2
+    },
+    {
+     "date": "2022-02-26",
+     "home": "Famalicao",
+     "away": "Tondela",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2022-02-26",
+     "home": "Maritimo",
+     "away": "Sp Lisbon",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-02-26",
+     "home": "Arouca",
+     "away": "Moreirense",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-02-27",
+     "home": "Vizela",
+     "away": "Portimonense",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-02-27",
+     "home": "Benfica",
+     "away": "Guimaraes",
+     "hg": 3,
+     "ag": 0
+    },
+    {
+     "date": "2022-02-27",
+     "home": "Estoril",
+     "away": "Boavista",
+     "hg": 2,
+     "ag": 3
+    },
+    {
+     "date": "2022-02-27",
+     "home": "Porto",
+     "away": "Gil Vicente",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-02-28",
+     "home": "Sp Braga",
+     "away": "Santa Clara",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2022-03-04",
+     "home": "Gil Vicente",
+     "away": "Estoril",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2022-03-05",
+     "home": "Boavista",
+     "away": "Sp Braga",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-03-05",
+     "home": "Portimonense",
+     "away": "Benfica",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2022-03-05",
+     "home": "Sp Lisbon",
+     "away": "Arouca",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2022-03-06",
+     "home": "Moreirense",
+     "away": "Maritimo",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2022-03-06",
+     "home": "Pacos Ferreira",
+     "away": "Porto",
+     "hg": 2,
+     "ag": 4
+    },
+    {
+     "date": "2022-03-06",
+     "home": "Guimaraes",
+     "away": "Famalicao",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2022-03-06",
+     "home": "Santa Clara",
+     "away": "Vizela",
+     "hg": 3,
+     "ag": 1
+    },
+    {
+     "date": "2022-03-07",
+     "home": "Tondela",
+     "away": "Belenenses",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-03-11",
+     "home": "Benfica",
+     "away": "Vizela",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-03-12",
+     "home": "Estoril",
+     "away": "Portimonense",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2022-03-12",
+     "home": "Famalicao",
+     "away": "Santa Clara",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2022-03-12",
+     "home": "Arouca",
+     "away": "Pacos Ferreira",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2022-03-12",
+     "home": "Belenenses",
+     "away": "Boavista",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2022-03-13",
+     "home": "Maritimo",
+     "away": "Guimaraes",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2022-03-13",
+     "home": "Porto",
+     "away": "Tondela",
+     "hg": 4,
+     "ag": 0
+    },
+    {
+     "date": "2022-03-13",
+     "home": "Sp Braga",
+     "away": "Gil Vicente",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2022-03-14",
+     "home": "Moreirense",
+     "away": "Sp Lisbon",
+     "hg": 0,
+     "ag": 2
+    },
+    {
+     "date": "2022-03-18",
+     "home": "Vizela",
+     "away": "Famalicao",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-03-19",
+     "home": "Tondela",
+     "away": "Arouca",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2022-03-19",
+     "home": "Santa Clara",
+     "away": "Belenenses",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2022-03-19",
+     "home": "Guimaraes",
+     "away": "Sp Lisbon",
+     "hg": 1,
+     "ag": 3
+    },
+    {
+     "date": "2022-03-20",
+     "home": "Gil Vicente",
+     "away": "Maritimo",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-03-20",
+     "home": "Pacos Ferreira",
+     "away": "Moreirense",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2022-03-20",
+     "home": "Benfica",
+     "away": "Estoril",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2022-03-20",
+     "home": "Portimonense",
+     "away": "Sp Braga",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2022-03-20",
+     "home": "Boavista",
+     "away": "Porto",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2022-04-01",
+     "home": "Sp Braga",
+     "away": "Benfica",
+     "hg": 3,
+     "ag": 2
+    },
+    {
+     "date": "2022-04-02",
+     "home": "Belenenses",
+     "away": "Portimonense",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2022-04-02",
+     "home": "Arouca",
+     "away": "Gil Vicente",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2022-04-02",
+     "home": "Estoril",
+     "away": "Vizela",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2022-04-02",
+     "home": "Famalicao",
+     "away": "Boavista",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2022-04-03",
+     "home": "Maritimo",
+     "away": "Tondela",
+     "hg": 1,
+     "ag": 3
+    },
+    {
+     "date": "2022-04-03",
+     "home": "Moreirense",
+     "away": "Guimaraes",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2022-04-03",
+     "home": "Sp Lisbon",
+     "away": "Pacos Ferreira",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2022-04-04",
+     "home": "Porto",
+     "away": "Santa Clara",
+     "hg": 3,
+     "ag": 0
+    },
+    {
+     "date": "2022-04-08",
+     "home": "Gil Vicente",
+     "away": "Moreirense",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2022-04-09",
+     "home": "Pacos Ferreira",
+     "away": "Maritimo",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2022-04-09",
+     "home": "Benfica",
+     "away": "Belenenses",
+     "hg": 3,
+     "ag": 1
+    },
+    {
+     "date": "2022-04-09",
+     "home": "Boavista",
+     "away": "Arouca",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2022-04-09",
+     "home": "Tondela",
+     "away": "Sp Lisbon",
+     "hg": 1,
+     "ag": 3
+    },
+    {
+     "date": "2022-04-10",
+     "home": "Portimonense",
+     "away": "Famalicao",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2022-04-10",
+     "home": "Santa Clara",
+     "away": "Estoril",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2022-04-10",
+     "home": "Guimaraes",
+     "away": "Porto",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2022-04-10",
+     "home": "Vizela",
+     "away": "Sp Braga",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2022-04-15",
+     "home": "Arouca",
+     "away": "Santa Clara",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-04-15",
+     "home": "Famalicao",
+     "away": "Gil Vicente",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2022-04-15",
+     "home": "Guimaraes",
+     "away": "Pacos Ferreira",
+     "hg": 4,
+     "ag": 0
+    },
+    {
+     "date": "2022-04-16",
+     "home": "Moreirense",
+     "away": "Tondela",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2022-04-16",
+     "home": "Belenenses",
+     "away": "Vizela",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2022-04-16",
+     "home": "Maritimo",
+     "away": "Boavista",
+     "hg": 4,
+     "ag": 0
+    },
+    {
+     "date": "2022-04-16",
+     "home": "Porto",
+     "away": "Portimonense",
+     "hg": 7,
+     "ag": 0
+    },
+    {
+     "date": "2022-04-17",
+     "home": "Sp Lisbon",
+     "away": "Benfica",
+     "hg": 0,
+     "ag": 2
+    },
+    {
+     "date": "2022-04-18",
+     "home": "Estoril",
+     "away": "Sp Braga",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2022-04-22",
+     "home": "Vizela",
+     "away": "Arouca",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2022-04-23",
+     "home": "Portimonense",
+     "away": "Moreirense",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2022-04-23",
+     "home": "Benfica",
+     "away": "Famalicao",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2022-04-23",
+     "home": "Santa Clara",
+     "away": "Maritimo",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2022-04-23",
+     "home": "Gil Vicente",
+     "away": "Pacos Ferreira",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-04-24",
+     "home": "Estoril",
+     "away": "Belenenses",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2022-04-24",
+     "home": "Tondela",
+     "away": "Guimaraes",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-04-25",
+     "home": "Sp Braga",
+     "away": "Porto",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2022-04-25",
+     "home": "Boavista",
+     "away": "Sp Lisbon",
+     "hg": 0,
+     "ag": 3
+    },
+    {
+     "date": "2022-04-29",
+     "home": "Famalicao",
+     "away": "Estoril",
+     "hg": 3,
+     "ag": 1
+    },
+    {
+     "date": "2022-04-30",
+     "home": "Arouca",
+     "away": "Portimonense",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2022-04-30",
+     "home": "Maritimo",
+     "away": "Benfica",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2022-04-30",
+     "home": "Porto",
+     "away": "Vizela",
+     "hg": 4,
+     "ag": 2
+    },
+    {
+     "date": "2022-04-30",
+     "home": "Belenenses",
+     "away": "Sp Braga",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2022-05-01",
+     "home": "Guimaraes",
+     "away": "Santa Clara",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-05-01",
+     "home": "Moreirense",
+     "away": "Boavista",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2022-05-01",
+     "home": "Sp Lisbon",
+     "away": "Gil Vicente",
+     "hg": 4,
+     "ag": 1
+    },
+    {
+     "date": "2022-05-02",
+     "home": "Pacos Ferreira",
+     "away": "Tondela",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-05-06",
+     "home": "Boavista",
+     "away": "Guimaraes",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-05-07",
+     "home": "Estoril",
+     "away": "Moreirense",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2022-05-07",
+     "home": "Benfica",
+     "away": "Porto",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2022-05-07",
+     "home": "Portimonense",
+     "away": "Sp Lisbon",
+     "hg": 2,
+     "ag": 3
+    },
+    {
+     "date": "2022-05-08",
+     "home": "Gil Vicente",
+     "away": "Tondela",
+     "hg": 3,
+     "ag": 0
+    },
+    {
+     "date": "2022-05-08",
+     "home": "Vizela",
+     "away": "Maritimo",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-05-08",
+     "home": "Sp Braga",
+     "away": "Arouca",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2022-05-08",
+     "home": "Santa Clara",
+     "away": "Pacos Ferreira",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2022-05-09",
+     "home": "Belenenses",
+     "away": "Famalicao",
+     "hg": 2,
+     "ag": 3
+    },
+    {
+     "date": "2022-05-13",
+     "home": "Pacos Ferreira",
+     "away": "Benfica",
+     "hg": 0,
+     "ag": 2
+    },
+    {
+     "date": "2022-05-14",
+     "home": "Arouca",
+     "away": "Belenenses",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2022-05-14",
+     "home": "Moreirense",
+     "away": "Vizela",
+     "hg": 4,
+     "ag": 1
+    },
+    {
+     "date": "2022-05-14",
+     "home": "Tondela",
+     "away": "Boavista",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2022-05-14",
+     "home": "Maritimo",
+     "away": "Portimonense",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2022-05-14",
+     "home": "Porto",
+     "away": "Estoril",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2022-05-14",
+     "home": "Sp Lisbon",
+     "away": "Santa Clara",
+     "hg": 4,
+     "ag": 0
+    },
+    {
+     "date": "2022-05-15",
+     "home": "Famalicao",
+     "away": "Sp Braga",
+     "hg": 3,
+     "ag": 2
+    },
+    {
+     "date": "2022-05-15",
+     "home": "Guimaraes",
+     "away": "Gil Vicente",
+     "hg": 5,
+     "ag": 0
+    }
+   ],
+   "predictions": {
+    "vicente": [
+     "Benfica",
+     "Porto",
+     "Sp Lisbon",
+     "Sp Braga",
+     "Guimaraes",
+     "Santa Clara",
+     "Moreirense",
+     "Pacos Ferreira",
+     "Tondela",
+     "Portimonense",
+     "Estoril",
+     "Belenenses",
+     "Gil Vicente",
+     "Maritimo",
+     "Famalicao",
+     "Boavista",
+     "Arouca",
+     "Vizela"
+    ],
+    "migas": [
+     "Sp Lisbon",
+     "Benfica",
+     "Porto",
+     "Sp Braga",
+     "Guimaraes",
+     "Estoril",
+     "Pacos Ferreira",
+     "Santa Clara",
+     "Moreirense",
+     "Gil Vicente",
+     "Arouca",
+     "Portimonense",
+     "Belenenses",
+     "Tondela",
+     "Maritimo",
+     "Boavista",
+     "Famalicao",
+     "Vizela"
+    ]
+   },
+   "cups": [
+    {
+     "name": "Taça de Portugal",
+     "winner": "Porto",
+     "picks": {
+      "vicente": "Benfica",
+      "migas": "Porto"
+     }
+    },
+    {
+     "name": "Taça da Liga",
+     "winner": "Sp Lisbon",
+     "picks": {
+      "vicente": "Sp Lisbon",
+      "migas": "Benfica"
+     }
+    }
+   ],
+   "updatedAt": "2026-12-19T14:51:55.669Z"
+  },
+  "en": {
+   "teams": [
+    "Arsenal",
+    "Aston Villa",
+    "Brentford",
+    "Brighton",
+    "Burnley",
+    "Chelsea",
+    "Crystal Palace",
+    "Everton",
+    "Leeds",
+    "Leicester",
+    "Liverpool",
+    "Man City",
+    "Man United",
+    "Newcastle",
+    "Norwich",
+    "Southampton",
+    "Tottenham",
+    "Watford",
+    "West Ham",
+    "Wolves"
+   ],
+   "matches": [
+    {
+     "date": "2021-08-13",
+     "home": "Brentford",
+     "away": "Arsenal",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2021-08-14",
+     "home": "Man United",
+     "away": "Leeds",
+     "hg": 5,
+     "ag": 1
+    },
+    {
+     "date": "2021-08-14",
+     "home": "Burnley",
+     "away": "Brighton",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2021-08-14",
+     "home": "Chelsea",
+     "away": "Crystal Palace",
+     "hg": 3,
+     "ag": 0
+    },
+    {
+     "date": "2021-08-14",
+     "home": "Everton",
+     "away": "Southampton",
+     "hg": 3,
+     "ag": 1
+    },
+    {
+     "date": "2021-08-14",
+     "home": "Leicester",
+     "away": "Wolves",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2021-08-14",
+     "home": "Watford",
+     "away": "Aston Villa",
+     "hg": 3,
+     "ag": 2
+    },
+    {
+     "date": "2021-08-14",
+     "home": "Norwich",
+     "away": "Liverpool",
+     "hg": 0,
+     "ag": 3
+    },
+    {
+     "date": "2021-08-15",
+     "home": "Newcastle",
+     "away": "West Ham",
+     "hg": 2,
+     "ag": 4
+    },
+    {
+     "date": "2021-08-15",
+     "home": "Tottenham",
+     "away": "Man City",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2021-08-21",
+     "home": "Liverpool",
+     "away": "Burnley",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2021-08-21",
+     "home": "Aston Villa",
+     "away": "Newcastle",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2021-08-21",
+     "home": "Crystal Palace",
+     "away": "Brentford",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2021-08-21",
+     "home": "Leeds",
+     "away": "Everton",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2021-08-21",
+     "home": "Man City",
+     "away": "Norwich",
+     "hg": 5,
+     "ag": 0
+    },
+    {
+     "date": "2021-08-21",
+     "home": "Brighton",
+     "away": "Watford",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2021-08-22",
+     "home": "Southampton",
+     "away": "Man United",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2021-08-22",
+     "home": "Wolves",
+     "away": "Tottenham",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2021-08-22",
+     "home": "Arsenal",
+     "away": "Chelsea",
+     "hg": 0,
+     "ag": 2
+    },
+    {
+     "date": "2021-08-23",
+     "home": "West Ham",
+     "away": "Leicester",
+     "hg": 4,
+     "ag": 1
+    },
+    {
+     "date": "2021-08-28",
+     "home": "Man City",
+     "away": "Arsenal",
+     "hg": 5,
+     "ag": 0
+    },
+    {
+     "date": "2021-08-28",
+     "home": "Aston Villa",
+     "away": "Brentford",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2021-08-28",
+     "home": "Brighton",
+     "away": "Everton",
+     "hg": 0,
+     "ag": 2
+    },
+    {
+     "date": "2021-08-28",
+     "home": "Newcastle",
+     "away": "Southampton",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2021-08-28",
+     "home": "Norwich",
+     "away": "Leicester",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2021-08-28",
+     "home": "West Ham",
+     "away": "Crystal Palace",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2021-08-28",
+     "home": "Liverpool",
+     "away": "Chelsea",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2021-08-29",
+     "home": "Burnley",
+     "away": "Leeds",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2021-08-29",
+     "home": "Tottenham",
+     "away": "Watford",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2021-08-29",
+     "home": "Wolves",
+     "away": "Man United",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2021-09-11",
+     "home": "Crystal Palace",
+     "away": "Tottenham",
+     "hg": 3,
+     "ag": 0
+    },
+    {
+     "date": "2021-09-11",
+     "home": "Arsenal",
+     "away": "Norwich",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2021-09-11",
+     "home": "Brentford",
+     "away": "Brighton",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2021-09-11",
+     "home": "Leicester",
+     "away": "Man City",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2021-09-11",
+     "home": "Man United",
+     "away": "Newcastle",
+     "hg": 4,
+     "ag": 1
+    },
+    {
+     "date": "2021-09-11",
+     "home": "Southampton",
+     "away": "West Ham",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2021-09-11",
+     "home": "Watford",
+     "away": "Wolves",
+     "hg": 0,
+     "ag": 2
+    },
+    {
+     "date": "2021-09-11",
+     "home": "Chelsea",
+     "away": "Aston Villa",
+     "hg": 3,
+     "ag": 0
+    },
+    {
+     "date": "2021-09-12",
+     "home": "Leeds",
+     "away": "Liverpool",
+     "hg": 0,
+     "ag": 3
+    },
+    {
+     "date": "2021-09-13",
+     "home": "Everton",
+     "away": "Burnley",
+     "hg": 3,
+     "ag": 1
+    },
+    {
+     "date": "2021-09-17",
+     "home": "Newcastle",
+     "away": "Leeds",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2021-09-18",
+     "home": "Wolves",
+     "away": "Brentford",
+     "hg": 0,
+     "ag": 2
+    },
+    {
+     "date": "2021-09-18",
+     "home": "Burnley",
+     "away": "Arsenal",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2021-09-18",
+     "home": "Liverpool",
+     "away": "Crystal Palace",
+     "hg": 3,
+     "ag": 0
+    },
+    {
+     "date": "2021-09-18",
+     "home": "Man City",
+     "away": "Southampton",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2021-09-18",
+     "home": "Norwich",
+     "away": "Watford",
+     "hg": 1,
+     "ag": 3
+    },
+    {
+     "date": "2021-09-18",
+     "home": "Aston Villa",
+     "away": "Everton",
+     "hg": 3,
+     "ag": 0
+    },
+    {
+     "date": "2021-09-19",
+     "home": "Brighton",
+     "away": "Leicester",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2021-09-19",
+     "home": "West Ham",
+     "away": "Man United",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2021-09-19",
+     "home": "Tottenham",
+     "away": "Chelsea",
+     "hg": 0,
+     "ag": 3
+    },
+    {
+     "date": "2021-09-25",
+     "home": "Chelsea",
+     "away": "Man City",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2021-09-25",
+     "home": "Man United",
+     "away": "Aston Villa",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2021-09-25",
+     "home": "Everton",
+     "away": "Norwich",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2021-09-25",
+     "home": "Leeds",
+     "away": "West Ham",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2021-09-25",
+     "home": "Leicester",
+     "away": "Burnley",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2021-09-25",
+     "home": "Watford",
+     "away": "Newcastle",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2021-09-25",
+     "home": "Brentford",
+     "away": "Liverpool",
+     "hg": 3,
+     "ag": 3
+    },
+    {
+     "date": "2021-09-26",
+     "home": "Southampton",
+     "away": "Wolves",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2021-09-26",
+     "home": "Arsenal",
+     "away": "Tottenham",
+     "hg": 3,
+     "ag": 1
+    },
+    {
+     "date": "2021-09-27",
+     "home": "Crystal Palace",
+     "away": "Brighton",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2021-10-02",
+     "home": "Man United",
+     "away": "Everton",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2021-10-02",
+     "home": "Burnley",
+     "away": "Norwich",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2021-10-02",
+     "home": "Chelsea",
+     "away": "Southampton",
+     "hg": 3,
+     "ag": 1
+    },
+    {
+     "date": "2021-10-02",
+     "home": "Leeds",
+     "away": "Watford",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2021-10-02",
+     "home": "Wolves",
+     "away": "Newcastle",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2021-10-02",
+     "home": "Brighton",
+     "away": "Arsenal",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2021-10-03",
+     "home": "Crystal Palace",
+     "away": "Leicester",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2021-10-03",
+     "home": "Tottenham",
+     "away": "Aston Villa",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2021-10-03",
+     "home": "West Ham",
+     "away": "Brentford",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2021-10-03",
+     "home": "Liverpool",
+     "away": "Man City",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2021-10-16",
+     "home": "Watford",
+     "away": "Liverpool",
+     "hg": 0,
+     "ag": 5
+    },
+    {
+     "date": "2021-10-16",
+     "home": "Aston Villa",
+     "away": "Wolves",
+     "hg": 2,
+     "ag": 3
+    },
+    {
+     "date": "2021-10-16",
+     "home": "Leicester",
+     "away": "Man United",
+     "hg": 4,
+     "ag": 2
+    },
+    {
+     "date": "2021-10-16",
+     "home": "Man City",
+     "away": "Burnley",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2021-10-16",
+     "home": "Norwich",
+     "away": "Brighton",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2021-10-16",
+     "home": "Southampton",
+     "away": "Leeds",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2021-10-16",
+     "home": "Brentford",
+     "away": "Chelsea",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2021-10-17",
+     "home": "Everton",
+     "away": "West Ham",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2021-10-17",
+     "home": "Newcastle",
+     "away": "Tottenham",
+     "hg": 2,
+     "ag": 3
+    },
+    {
+     "date": "2021-10-18",
+     "home": "Arsenal",
+     "away": "Crystal Palace",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2021-10-22",
+     "home": "Arsenal",
+     "away": "Aston Villa",
+     "hg": 3,
+     "ag": 1
+    },
+    {
+     "date": "2021-10-23",
+     "home": "Chelsea",
+     "away": "Norwich",
+     "hg": 7,
+     "ag": 0
+    },
+    {
+     "date": "2021-10-23",
+     "home": "Crystal Palace",
+     "away": "Newcastle",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2021-10-23",
+     "home": "Everton",
+     "away": "Watford",
+     "hg": 2,
+     "ag": 5
+    },
+    {
+     "date": "2021-10-23",
+     "home": "Leeds",
+     "away": "Wolves",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2021-10-23",
+     "home": "Southampton",
+     "away": "Burnley",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2021-10-23",
+     "home": "Brighton",
+     "away": "Man City",
+     "hg": 1,
+     "ag": 4
+    },
+    {
+     "date": "2021-10-24",
+     "home": "Brentford",
+     "away": "Leicester",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2021-10-24",
+     "home": "West Ham",
+     "away": "Tottenham",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2021-10-24",
+     "home": "Man United",
+     "away": "Liverpool",
+     "hg": 0,
+     "ag": 5
+    },
+    {
+     "date": "2021-10-30",
+     "home": "Leicester",
+     "away": "Arsenal",
+     "hg": 0,
+     "ag": 2
+    },
+    {
+     "date": "2021-10-30",
+     "home": "Burnley",
+     "away": "Brentford",
+     "hg": 3,
+     "ag": 1
+    },
+    {
+     "date": "2021-10-30",
+     "home": "Liverpool",
+     "away": "Brighton",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2021-10-30",
+     "home": "Man City",
+     "away": "Crystal Palace",
+     "hg": 0,
+     "ag": 2
+    },
+    {
+     "date": "2021-10-30",
+     "home": "Newcastle",
+     "away": "Chelsea",
+     "hg": 0,
+     "ag": 3
+    },
+    {
+     "date": "2021-10-30",
+     "home": "Watford",
+     "away": "Southampton",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2021-10-30",
+     "home": "Tottenham",
+     "away": "Man United",
+     "hg": 0,
+     "ag": 3
+    },
+    {
+     "date": "2021-10-31",
+     "home": "Norwich",
+     "away": "Leeds",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2021-10-31",
+     "home": "Aston Villa",
+     "away": "West Ham",
+     "hg": 1,
+     "ag": 4
+    },
+    {
+     "date": "2021-11-01",
+     "home": "Wolves",
+     "away": "Everton",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2021-11-05",
+     "home": "Southampton",
+     "away": "Aston Villa",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2021-11-06",
+     "home": "Man United",
+     "away": "Man City",
+     "hg": 0,
+     "ag": 2
+    },
+    {
+     "date": "2021-11-06",
+     "home": "Brentford",
+     "away": "Norwich",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2021-11-06",
+     "home": "Chelsea",
+     "away": "Burnley",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2021-11-06",
+     "home": "Crystal Palace",
+     "away": "Wolves",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2021-11-06",
+     "home": "Brighton",
+     "away": "Newcastle",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2021-11-07",
+     "home": "Arsenal",
+     "away": "Watford",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2021-11-07",
+     "home": "Everton",
+     "away": "Tottenham",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2021-11-07",
+     "home": "Leeds",
+     "away": "Leicester",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2021-11-07",
+     "home": "West Ham",
+     "away": "Liverpool",
+     "hg": 3,
+     "ag": 2
+    },
+    {
+     "date": "2021-11-20",
+     "home": "Leicester",
+     "away": "Chelsea",
+     "hg": 0,
+     "ag": 3
+    },
+    {
+     "date": "2021-11-20",
+     "home": "Aston Villa",
+     "away": "Brighton",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2021-11-20",
+     "home": "Burnley",
+     "away": "Crystal Palace",
+     "hg": 3,
+     "ag": 3
+    },
+    {
+     "date": "2021-11-20",
+     "home": "Newcastle",
+     "away": "Brentford",
+     "hg": 3,
+     "ag": 3
+    },
+    {
+     "date": "2021-11-20",
+     "home": "Norwich",
+     "away": "Southampton",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2021-11-20",
+     "home": "Watford",
+     "away": "Man United",
+     "hg": 4,
+     "ag": 1
+    },
+    {
+     "date": "2021-11-20",
+     "home": "Wolves",
+     "away": "West Ham",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2021-11-20",
+     "home": "Liverpool",
+     "away": "Arsenal",
+     "hg": 4,
+     "ag": 0
+    },
+    {
+     "date": "2021-11-21",
+     "home": "Man City",
+     "away": "Everton",
+     "hg": 3,
+     "ag": 0
+    },
+    {
+     "date": "2021-11-21",
+     "home": "Tottenham",
+     "away": "Leeds",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2021-11-27",
+     "home": "Arsenal",
+     "away": "Newcastle",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2021-11-27",
+     "home": "Crystal Palace",
+     "away": "Aston Villa",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2021-11-27",
+     "home": "Liverpool",
+     "away": "Southampton",
+     "hg": 4,
+     "ag": 0
+    },
+    {
+     "date": "2021-11-27",
+     "home": "Norwich",
+     "away": "Wolves",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2021-11-27",
+     "home": "Brighton",
+     "away": "Leeds",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2021-11-28",
+     "home": "Brentford",
+     "away": "Everton",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2021-11-28",
+     "home": "Leicester",
+     "away": "Watford",
+     "hg": 4,
+     "ag": 2
+    },
+    {
+     "date": "2021-11-28",
+     "home": "Man City",
+     "away": "West Ham",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2021-11-28",
+     "home": "Chelsea",
+     "away": "Man United",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2021-11-30",
+     "home": "Newcastle",
+     "away": "Norwich",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2021-11-30",
+     "home": "Leeds",
+     "away": "Crystal Palace",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2021-12-01",
+     "home": "Southampton",
+     "away": "Leicester",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2021-12-01",
+     "home": "Watford",
+     "away": "Chelsea",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2021-12-01",
+     "home": "West Ham",
+     "away": "Brighton",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2021-12-01",
+     "home": "Wolves",
+     "away": "Burnley",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2021-12-01",
+     "home": "Aston Villa",
+     "away": "Man City",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2021-12-01",
+     "home": "Everton",
+     "away": "Liverpool",
+     "hg": 1,
+     "ag": 4
+    },
+    {
+     "date": "2021-12-02",
+     "home": "Tottenham",
+     "away": "Brentford",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2021-12-02",
+     "home": "Man United",
+     "away": "Arsenal",
+     "hg": 3,
+     "ag": 2
+    },
+    {
+     "date": "2021-12-04",
+     "home": "West Ham",
+     "away": "Chelsea",
+     "hg": 3,
+     "ag": 2
+    },
+    {
+     "date": "2021-12-04",
+     "home": "Newcastle",
+     "away": "Burnley",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2021-12-04",
+     "home": "Southampton",
+     "away": "Brighton",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2021-12-04",
+     "home": "Wolves",
+     "away": "Liverpool",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2021-12-04",
+     "home": "Watford",
+     "away": "Man City",
+     "hg": 1,
+     "ag": 3
+    },
+    {
+     "date": "2021-12-05",
+     "home": "Leeds",
+     "away": "Brentford",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2021-12-05",
+     "home": "Man United",
+     "away": "Crystal Palace",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2021-12-05",
+     "home": "Tottenham",
+     "away": "Norwich",
+     "hg": 3,
+     "ag": 0
+    },
+    {
+     "date": "2021-12-05",
+     "home": "Aston Villa",
+     "away": "Leicester",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2021-12-06",
+     "home": "Everton",
+     "away": "Arsenal",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2021-12-10",
+     "home": "Brentford",
+     "away": "Watford",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2021-12-11",
+     "home": "Man City",
+     "away": "Wolves",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2021-12-11",
+     "home": "Arsenal",
+     "away": "Southampton",
+     "hg": 3,
+     "ag": 0
+    },
+    {
+     "date": "2021-12-11",
+     "home": "Chelsea",
+     "away": "Leeds",
+     "hg": 3,
+     "ag": 2
+    },
+    {
+     "date": "2021-12-11",
+     "home": "Liverpool",
+     "away": "Aston Villa",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2021-12-11",
+     "home": "Norwich",
+     "away": "Man United",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2021-12-12",
+     "home": "Burnley",
+     "away": "West Ham",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2021-12-12",
+     "home": "Leicester",
+     "away": "Newcastle",
+     "hg": 4,
+     "ag": 0
+    },
+    {
+     "date": "2021-12-12",
+     "home": "Crystal Palace",
+     "away": "Everton",
+     "hg": 3,
+     "ag": 1
+    },
+    {
+     "date": "2021-12-14",
+     "home": "Norwich",
+     "away": "Aston Villa",
+     "hg": 0,
+     "ag": 2
+    },
+    {
+     "date": "2021-12-14",
+     "home": "Man City",
+     "away": "Leeds",
+     "hg": 7,
+     "ag": 0
+    },
+    {
+     "date": "2021-12-15",
+     "home": "Brighton",
+     "away": "Wolves",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2021-12-15",
+     "home": "Crystal Palace",
+     "away": "Southampton",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2021-12-15",
+     "home": "Arsenal",
+     "away": "West Ham",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2021-12-16",
+     "home": "Chelsea",
+     "away": "Everton",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2021-12-16",
+     "home": "Liverpool",
+     "away": "Newcastle",
+     "hg": 3,
+     "ag": 1
+    },
+    {
+     "date": "2021-12-18",
+     "home": "Leeds",
+     "away": "Arsenal",
+     "hg": 1,
+     "ag": 4
+    },
+    {
+     "date": "2021-12-19",
+     "home": "Newcastle",
+     "away": "Man City",
+     "hg": 0,
+     "ag": 4
+    },
+    {
+     "date": "2021-12-19",
+     "home": "Wolves",
+     "away": "Chelsea",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2021-12-19",
+     "home": "Tottenham",
+     "away": "Liverpool",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2021-12-26",
+     "home": "Man City",
+     "away": "Leicester",
+     "hg": 6,
+     "ag": 3
+    },
+    {
+     "date": "2021-12-26",
+     "home": "Norwich",
+     "away": "Arsenal",
+     "hg": 0,
+     "ag": 5
+    },
+    {
+     "date": "2021-12-26",
+     "home": "Tottenham",
+     "away": "Crystal Palace",
+     "hg": 3,
+     "ag": 0
+    },
+    {
+     "date": "2021-12-26",
+     "home": "West Ham",
+     "away": "Southampton",
+     "hg": 2,
+     "ag": 3
+    },
+    {
+     "date": "2021-12-26",
+     "home": "Aston Villa",
+     "away": "Chelsea",
+     "hg": 1,
+     "ag": 3
+    },
+    {
+     "date": "2021-12-26",
+     "home": "Brighton",
+     "away": "Brentford",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2021-12-27",
+     "home": "Newcastle",
+     "away": "Man United",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2021-12-28",
+     "home": "Crystal Palace",
+     "away": "Norwich",
+     "hg": 3,
+     "ag": 0
+    },
+    {
+     "date": "2021-12-28",
+     "home": "Southampton",
+     "away": "Tottenham",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2021-12-28",
+     "home": "Watford",
+     "away": "West Ham",
+     "hg": 1,
+     "ag": 4
+    },
+    {
+     "date": "2021-12-28",
+     "home": "Leicester",
+     "away": "Liverpool",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2021-12-29",
+     "home": "Chelsea",
+     "away": "Brighton",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2021-12-29",
+     "home": "Brentford",
+     "away": "Man City",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2021-12-30",
+     "home": "Man United",
+     "away": "Burnley",
+     "hg": 3,
+     "ag": 1
+    },
+    {
+     "date": "2022-01-01",
+     "home": "Arsenal",
+     "away": "Man City",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2022-01-01",
+     "home": "Watford",
+     "away": "Tottenham",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2022-01-01",
+     "home": "Crystal Palace",
+     "away": "West Ham",
+     "hg": 2,
+     "ag": 3
+    },
+    {
+     "date": "2022-01-02",
+     "home": "Brentford",
+     "away": "Aston Villa",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2022-01-02",
+     "home": "Everton",
+     "away": "Brighton",
+     "hg": 2,
+     "ag": 3
+    },
+    {
+     "date": "2022-01-02",
+     "home": "Leeds",
+     "away": "Burnley",
+     "hg": 3,
+     "ag": 1
+    },
+    {
+     "date": "2022-01-02",
+     "home": "Chelsea",
+     "away": "Liverpool",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2022-01-03",
+     "home": "Man United",
+     "away": "Wolves",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2022-01-11",
+     "home": "Southampton",
+     "away": "Brentford",
+     "hg": 4,
+     "ag": 1
+    },
+    {
+     "date": "2022-01-12",
+     "home": "West Ham",
+     "away": "Norwich",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2022-01-14",
+     "home": "Brighton",
+     "away": "Crystal Palace",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-01-15",
+     "home": "Man City",
+     "away": "Chelsea",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2022-01-15",
+     "home": "Newcastle",
+     "away": "Watford",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-01-15",
+     "home": "Norwich",
+     "away": "Everton",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2022-01-15",
+     "home": "Wolves",
+     "away": "Southampton",
+     "hg": 3,
+     "ag": 1
+    },
+    {
+     "date": "2022-01-15",
+     "home": "Aston Villa",
+     "away": "Man United",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2022-01-16",
+     "home": "Liverpool",
+     "away": "Brentford",
+     "hg": 3,
+     "ag": 0
+    },
+    {
+     "date": "2022-01-16",
+     "home": "West Ham",
+     "away": "Leeds",
+     "hg": 2,
+     "ag": 3
+    },
+    {
+     "date": "2022-01-18",
+     "home": "Brighton",
+     "away": "Chelsea",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-01-19",
+     "home": "Leicester",
+     "away": "Tottenham",
+     "hg": 2,
+     "ag": 3
+    },
+    {
+     "date": "2022-01-19",
+     "home": "Brentford",
+     "away": "Man United",
+     "hg": 1,
+     "ag": 3
+    },
+    {
+     "date": "2022-01-21",
+     "home": "Watford",
+     "away": "Norwich",
+     "hg": 0,
+     "ag": 3
+    },
+    {
+     "date": "2022-01-22",
+     "home": "Everton",
+     "away": "Aston Villa",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2022-01-22",
+     "home": "Brentford",
+     "away": "Wolves",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2022-01-22",
+     "home": "Leeds",
+     "away": "Newcastle",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2022-01-22",
+     "home": "Man United",
+     "away": "West Ham",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2022-01-22",
+     "home": "Southampton",
+     "away": "Man City",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-01-23",
+     "home": "Arsenal",
+     "away": "Burnley",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2022-01-23",
+     "home": "Crystal Palace",
+     "away": "Liverpool",
+     "hg": 1,
+     "ag": 3
+    },
+    {
+     "date": "2022-01-23",
+     "home": "Leicester",
+     "away": "Brighton",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-01-23",
+     "home": "Chelsea",
+     "away": "Tottenham",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2022-02-05",
+     "home": "Burnley",
+     "away": "Watford",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2022-02-08",
+     "home": "Newcastle",
+     "away": "Everton",
+     "hg": 3,
+     "ag": 1
+    },
+    {
+     "date": "2022-02-08",
+     "home": "West Ham",
+     "away": "Watford",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2022-02-08",
+     "home": "Burnley",
+     "away": "Man United",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-02-09",
+     "home": "Man City",
+     "away": "Brentford",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2022-02-09",
+     "home": "Norwich",
+     "away": "Crystal Palace",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-02-09",
+     "home": "Tottenham",
+     "away": "Southampton",
+     "hg": 2,
+     "ag": 3
+    },
+    {
+     "date": "2022-02-09",
+     "home": "Aston Villa",
+     "away": "Leeds",
+     "hg": 3,
+     "ag": 3
+    },
+    {
+     "date": "2022-02-10",
+     "home": "Liverpool",
+     "away": "Leicester",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2022-02-10",
+     "home": "Wolves",
+     "away": "Arsenal",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2022-02-12",
+     "home": "Man United",
+     "away": "Southampton",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-02-12",
+     "home": "Brentford",
+     "away": "Crystal Palace",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2022-02-12",
+     "home": "Everton",
+     "away": "Leeds",
+     "hg": 3,
+     "ag": 0
+    },
+    {
+     "date": "2022-02-12",
+     "home": "Watford",
+     "away": "Brighton",
+     "hg": 0,
+     "ag": 2
+    },
+    {
+     "date": "2022-02-12",
+     "home": "Norwich",
+     "away": "Man City",
+     "hg": 0,
+     "ag": 4
+    },
+    {
+     "date": "2022-02-13",
+     "home": "Burnley",
+     "away": "Liverpool",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2022-02-13",
+     "home": "Newcastle",
+     "away": "Aston Villa",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2022-02-13",
+     "home": "Tottenham",
+     "away": "Wolves",
+     "hg": 0,
+     "ag": 2
+    },
+    {
+     "date": "2022-02-13",
+     "home": "Leicester",
+     "away": "West Ham",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2022-02-15",
+     "home": "Man United",
+     "away": "Brighton",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2022-02-19",
+     "home": "West Ham",
+     "away": "Newcastle",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-02-19",
+     "home": "Arsenal",
+     "away": "Brentford",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2022-02-19",
+     "home": "Aston Villa",
+     "away": "Watford",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2022-02-19",
+     "home": "Brighton",
+     "away": "Burnley",
+     "hg": 0,
+     "ag": 3
+    },
+    {
+     "date": "2022-02-19",
+     "home": "Crystal Palace",
+     "away": "Chelsea",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2022-02-19",
+     "home": "Liverpool",
+     "away": "Norwich",
+     "hg": 3,
+     "ag": 1
+    },
+    {
+     "date": "2022-02-19",
+     "home": "Southampton",
+     "away": "Everton",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2022-02-19",
+     "home": "Man City",
+     "away": "Tottenham",
+     "hg": 2,
+     "ag": 3
+    },
+    {
+     "date": "2022-02-20",
+     "home": "Leeds",
+     "away": "Man United",
+     "hg": 2,
+     "ag": 4
+    },
+    {
+     "date": "2022-02-20",
+     "home": "Wolves",
+     "away": "Leicester",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2022-02-23",
+     "home": "Burnley",
+     "away": "Tottenham",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2022-02-23",
+     "home": "Watford",
+     "away": "Crystal Palace",
+     "hg": 1,
+     "ag": 4
+    },
+    {
+     "date": "2022-02-23",
+     "home": "Liverpool",
+     "away": "Leeds",
+     "hg": 6,
+     "ag": 0
+    },
+    {
+     "date": "2022-02-24",
+     "home": "Arsenal",
+     "away": "Wolves",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2022-02-25",
+     "home": "Southampton",
+     "away": "Norwich",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2022-02-26",
+     "home": "Leeds",
+     "away": "Tottenham",
+     "hg": 0,
+     "ag": 4
+    },
+    {
+     "date": "2022-02-26",
+     "home": "Brentford",
+     "away": "Newcastle",
+     "hg": 0,
+     "ag": 2
+    },
+    {
+     "date": "2022-02-26",
+     "home": "Crystal Palace",
+     "away": "Burnley",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-02-26",
+     "home": "Man United",
+     "away": "Watford",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2022-02-26",
+     "home": "Brighton",
+     "away": "Aston Villa",
+     "hg": 0,
+     "ag": 2
+    },
+    {
+     "date": "2022-02-26",
+     "home": "Everton",
+     "away": "Man City",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2022-02-27",
+     "home": "West Ham",
+     "away": "Wolves",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2022-03-01",
+     "home": "Burnley",
+     "away": "Leicester",
+     "hg": 0,
+     "ag": 2
+    },
+    {
+     "date": "2022-03-05",
+     "home": "Leicester",
+     "away": "Leeds",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2022-03-05",
+     "home": "Aston Villa",
+     "away": "Southampton",
+     "hg": 4,
+     "ag": 0
+    },
+    {
+     "date": "2022-03-05",
+     "home": "Burnley",
+     "away": "Chelsea",
+     "hg": 0,
+     "ag": 4
+    },
+    {
+     "date": "2022-03-05",
+     "home": "Newcastle",
+     "away": "Brighton",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2022-03-05",
+     "home": "Norwich",
+     "away": "Brentford",
+     "hg": 1,
+     "ag": 3
+    },
+    {
+     "date": "2022-03-05",
+     "home": "Wolves",
+     "away": "Crystal Palace",
+     "hg": 0,
+     "ag": 2
+    },
+    {
+     "date": "2022-03-05",
+     "home": "Liverpool",
+     "away": "West Ham",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2022-03-06",
+     "home": "Watford",
+     "away": "Arsenal",
+     "hg": 2,
+     "ag": 3
+    },
+    {
+     "date": "2022-03-06",
+     "home": "Man City",
+     "away": "Man United",
+     "hg": 4,
+     "ag": 1
+    },
+    {
+     "date": "2022-03-07",
+     "home": "Tottenham",
+     "away": "Everton",
+     "hg": 5,
+     "ag": 0
+    },
+    {
+     "date": "2022-03-10",
+     "home": "Norwich",
+     "away": "Chelsea",
+     "hg": 1,
+     "ag": 3
+    },
+    {
+     "date": "2022-03-10",
+     "home": "Southampton",
+     "away": "Newcastle",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2022-03-10",
+     "home": "Wolves",
+     "away": "Watford",
+     "hg": 4,
+     "ag": 0
+    },
+    {
+     "date": "2022-03-10",
+     "home": "Leeds",
+     "away": "Aston Villa",
+     "hg": 0,
+     "ag": 3
+    },
+    {
+     "date": "2022-03-12",
+     "home": "Brighton",
+     "away": "Liverpool",
+     "hg": 0,
+     "ag": 2
+    },
+    {
+     "date": "2022-03-12",
+     "home": "Brentford",
+     "away": "Burnley",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2022-03-12",
+     "home": "Man United",
+     "away": "Tottenham",
+     "hg": 3,
+     "ag": 2
+    },
+    {
+     "date": "2022-03-13",
+     "home": "Chelsea",
+     "away": "Newcastle",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2022-03-13",
+     "home": "Everton",
+     "away": "Wolves",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2022-03-13",
+     "home": "Leeds",
+     "away": "Norwich",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2022-03-13",
+     "home": "Southampton",
+     "away": "Watford",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2022-03-13",
+     "home": "West Ham",
+     "away": "Aston Villa",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2022-03-13",
+     "home": "Arsenal",
+     "away": "Leicester",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2022-03-14",
+     "home": "Crystal Palace",
+     "away": "Man City",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2022-03-16",
+     "home": "Brighton",
+     "away": "Tottenham",
+     "hg": 0,
+     "ag": 2
+    },
+    {
+     "date": "2022-03-16",
+     "home": "Arsenal",
+     "away": "Liverpool",
+     "hg": 0,
+     "ag": 2
+    },
+    {
+     "date": "2022-03-17",
+     "home": "Everton",
+     "away": "Newcastle",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2022-03-18",
+     "home": "Wolves",
+     "away": "Leeds",
+     "hg": 2,
+     "ag": 3
+    },
+    {
+     "date": "2022-03-19",
+     "home": "Aston Villa",
+     "away": "Arsenal",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2022-03-20",
+     "home": "Leicester",
+     "away": "Brentford",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2022-03-20",
+     "home": "Tottenham",
+     "away": "West Ham",
+     "hg": 3,
+     "ag": 1
+    },
+    {
+     "date": "2022-04-02",
+     "home": "Liverpool",
+     "away": "Watford",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2022-04-02",
+     "home": "Brighton",
+     "away": "Norwich",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2022-04-02",
+     "home": "Burnley",
+     "away": "Man City",
+     "hg": 0,
+     "ag": 2
+    },
+    {
+     "date": "2022-04-02",
+     "home": "Chelsea",
+     "away": "Brentford",
+     "hg": 1,
+     "ag": 4
+    },
+    {
+     "date": "2022-04-02",
+     "home": "Leeds",
+     "away": "Southampton",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-04-02",
+     "home": "Wolves",
+     "away": "Aston Villa",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2022-04-02",
+     "home": "Man United",
+     "away": "Leicester",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-04-03",
+     "home": "West Ham",
+     "away": "Everton",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2022-04-03",
+     "home": "Tottenham",
+     "away": "Newcastle",
+     "hg": 5,
+     "ag": 1
+    },
+    {
+     "date": "2022-04-04",
+     "home": "Crystal Palace",
+     "away": "Arsenal",
+     "hg": 3,
+     "ag": 0
+    },
+    {
+     "date": "2022-04-06",
+     "home": "Burnley",
+     "away": "Everton",
+     "hg": 3,
+     "ag": 2
+    },
+    {
+     "date": "2022-04-08",
+     "home": "Newcastle",
+     "away": "Wolves",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2022-04-09",
+     "home": "Everton",
+     "away": "Man United",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2022-04-09",
+     "home": "Arsenal",
+     "away": "Brighton",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2022-04-09",
+     "home": "Southampton",
+     "away": "Chelsea",
+     "hg": 0,
+     "ag": 6
+    },
+    {
+     "date": "2022-04-09",
+     "home": "Watford",
+     "away": "Leeds",
+     "hg": 0,
+     "ag": 3
+    },
+    {
+     "date": "2022-04-09",
+     "home": "Aston Villa",
+     "away": "Tottenham",
+     "hg": 0,
+     "ag": 4
+    },
+    {
+     "date": "2022-04-10",
+     "home": "Brentford",
+     "away": "West Ham",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2022-04-10",
+     "home": "Leicester",
+     "away": "Crystal Palace",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2022-04-10",
+     "home": "Norwich",
+     "away": "Burnley",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2022-04-10",
+     "home": "Man City",
+     "away": "Liverpool",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2022-04-16",
+     "home": "Tottenham",
+     "away": "Brighton",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2022-04-16",
+     "home": "Man United",
+     "away": "Norwich",
+     "hg": 3,
+     "ag": 2
+    },
+    {
+     "date": "2022-04-16",
+     "home": "Southampton",
+     "away": "Arsenal",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2022-04-16",
+     "home": "Watford",
+     "away": "Brentford",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2022-04-17",
+     "home": "Newcastle",
+     "away": "Leicester",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2022-04-17",
+     "home": "West Ham",
+     "away": "Burnley",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-04-19",
+     "home": "Liverpool",
+     "away": "Man United",
+     "hg": 4,
+     "ag": 0
+    },
+    {
+     "date": "2022-04-20",
+     "home": "Chelsea",
+     "away": "Arsenal",
+     "hg": 2,
+     "ag": 4
+    },
+    {
+     "date": "2022-04-20",
+     "home": "Everton",
+     "away": "Leicester",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-04-20",
+     "home": "Newcastle",
+     "away": "Crystal Palace",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2022-04-20",
+     "home": "Man City",
+     "away": "Brighton",
+     "hg": 3,
+     "ag": 0
+    },
+    {
+     "date": "2022-04-21",
+     "home": "Burnley",
+     "away": "Southampton",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2022-04-23",
+     "home": "Arsenal",
+     "away": "Man United",
+     "hg": 3,
+     "ag": 1
+    },
+    {
+     "date": "2022-04-23",
+     "home": "Leicester",
+     "away": "Aston Villa",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2022-04-23",
+     "home": "Man City",
+     "away": "Watford",
+     "hg": 5,
+     "ag": 1
+    },
+    {
+     "date": "2022-04-23",
+     "home": "Norwich",
+     "away": "Newcastle",
+     "hg": 0,
+     "ag": 3
+    },
+    {
+     "date": "2022-04-23",
+     "home": "Brentford",
+     "away": "Tottenham",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2022-04-24",
+     "home": "Brighton",
+     "away": "Southampton",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2022-04-24",
+     "home": "Burnley",
+     "away": "Wolves",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2022-04-24",
+     "home": "Chelsea",
+     "away": "West Ham",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2022-04-24",
+     "home": "Liverpool",
+     "away": "Everton",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2022-04-25",
+     "home": "Crystal Palace",
+     "away": "Leeds",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2022-04-28",
+     "home": "Man United",
+     "away": "Chelsea",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-04-30",
+     "home": "Newcastle",
+     "away": "Liverpool",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2022-04-30",
+     "home": "Aston Villa",
+     "away": "Norwich",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2022-04-30",
+     "home": "Southampton",
+     "away": "Crystal Palace",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2022-04-30",
+     "home": "Watford",
+     "away": "Burnley",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2022-04-30",
+     "home": "Wolves",
+     "away": "Brighton",
+     "hg": 0,
+     "ag": 3
+    },
+    {
+     "date": "2022-04-30",
+     "home": "Leeds",
+     "away": "Man City",
+     "hg": 0,
+     "ag": 4
+    },
+    {
+     "date": "2022-05-01",
+     "home": "Everton",
+     "away": "Chelsea",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2022-05-01",
+     "home": "Tottenham",
+     "away": "Leicester",
+     "hg": 3,
+     "ag": 1
+    },
+    {
+     "date": "2022-05-01",
+     "home": "West Ham",
+     "away": "Arsenal",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2022-05-02",
+     "home": "Man United",
+     "away": "Brentford",
+     "hg": 3,
+     "ag": 0
+    },
+    {
+     "date": "2022-05-07",
+     "home": "Brentford",
+     "away": "Southampton",
+     "hg": 3,
+     "ag": 0
+    },
+    {
+     "date": "2022-05-07",
+     "home": "Burnley",
+     "away": "Aston Villa",
+     "hg": 1,
+     "ag": 3
+    },
+    {
+     "date": "2022-05-07",
+     "home": "Chelsea",
+     "away": "Wolves",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2022-05-07",
+     "home": "Crystal Palace",
+     "away": "Watford",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2022-05-07",
+     "home": "Brighton",
+     "away": "Man United",
+     "hg": 4,
+     "ag": 0
+    },
+    {
+     "date": "2022-05-07",
+     "home": "Liverpool",
+     "away": "Tottenham",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-05-08",
+     "home": "Arsenal",
+     "away": "Leeds",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2022-05-08",
+     "home": "Leicester",
+     "away": "Everton",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2022-05-08",
+     "home": "Norwich",
+     "away": "West Ham",
+     "hg": 0,
+     "ag": 4
+    },
+    {
+     "date": "2022-05-08",
+     "home": "Man City",
+     "away": "Newcastle",
+     "hg": 5,
+     "ag": 0
+    },
+    {
+     "date": "2022-05-10",
+     "home": "Aston Villa",
+     "away": "Liverpool",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2022-05-11",
+     "home": "Leeds",
+     "away": "Chelsea",
+     "hg": 0,
+     "ag": 3
+    },
+    {
+     "date": "2022-05-11",
+     "home": "Leicester",
+     "away": "Norwich",
+     "hg": 3,
+     "ag": 0
+    },
+    {
+     "date": "2022-05-11",
+     "home": "Watford",
+     "away": "Everton",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2022-05-11",
+     "home": "Wolves",
+     "away": "Man City",
+     "hg": 1,
+     "ag": 5
+    },
+    {
+     "date": "2022-05-12",
+     "home": "Tottenham",
+     "away": "Arsenal",
+     "hg": 3,
+     "ag": 0
+    },
+    {
+     "date": "2022-05-15",
+     "home": "Tottenham",
+     "away": "Burnley",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2022-05-15",
+     "home": "Aston Villa",
+     "away": "Crystal Palace",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-05-15",
+     "home": "Leeds",
+     "away": "Brighton",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-05-15",
+     "home": "Watford",
+     "away": "Leicester",
+     "hg": 1,
+     "ag": 5
+    },
+    {
+     "date": "2022-05-15",
+     "home": "West Ham",
+     "away": "Man City",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2022-05-15",
+     "home": "Wolves",
+     "away": "Norwich",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-05-15",
+     "home": "Everton",
+     "away": "Brentford",
+     "hg": 2,
+     "ag": 3
+    },
+    {
+     "date": "2022-05-16",
+     "home": "Newcastle",
+     "away": "Arsenal",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2022-05-17",
+     "home": "Southampton",
+     "away": "Liverpool",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2022-05-19",
+     "home": "Everton",
+     "away": "Crystal Palace",
+     "hg": 3,
+     "ag": 2
+    },
+    {
+     "date": "2022-05-19",
+     "home": "Aston Villa",
+     "away": "Burnley",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-05-19",
+     "home": "Chelsea",
+     "away": "Leicester",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-05-22",
+     "home": "Arsenal",
+     "away": "Everton",
+     "hg": 5,
+     "ag": 1
+    },
+    {
+     "date": "2022-05-22",
+     "home": "Brentford",
+     "away": "Leeds",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2022-05-22",
+     "home": "Brighton",
+     "away": "West Ham",
+     "hg": 3,
+     "ag": 1
+    },
+    {
+     "date": "2022-05-22",
+     "home": "Burnley",
+     "away": "Newcastle",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2022-05-22",
+     "home": "Chelsea",
+     "away": "Watford",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2022-05-22",
+     "home": "Crystal Palace",
+     "away": "Man United",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2022-05-22",
+     "home": "Leicester",
+     "away": "Southampton",
+     "hg": 4,
+     "ag": 1
+    },
+    {
+     "date": "2022-05-22",
+     "home": "Liverpool",
+     "away": "Wolves",
+     "hg": 3,
+     "ag": 1
+    },
+    {
+     "date": "2022-05-22",
+     "home": "Man City",
+     "away": "Aston Villa",
+     "hg": 3,
+     "ag": 2
+    },
+    {
+     "date": "2022-05-22",
+     "home": "Norwich",
+     "away": "Tottenham",
+     "hg": 0,
+     "ag": 5
+    }
+   ],
+   "predictions": {
+    "vicente": [
+     "Man City",
+     "Chelsea",
+     "Man United",
+     "Liverpool",
+     "Leicester",
+     "Arsenal",
+     "Tottenham",
+     "West Ham",
+     "Aston Villa",
+     "Leeds",
+     "Everton",
+     "Wolves",
+     "Newcastle",
+     "Brighton",
+     "Norwich",
+     "Burnley",
+     "Crystal Palace",
+     "Brentford",
+     "Southampton",
+     "Watford"
+    ],
+    "migas": [
+     "Man City",
+     "Man United",
+     "Chelsea",
+     "Leicester",
+     "Liverpool",
+     "Arsenal",
+     "Tottenham",
+     "Leeds",
+     "Aston Villa",
+     "Everton",
+     "West Ham",
+     "Wolves",
+     "Brentford",
+     "Burnley",
+     "Brighton",
+     "Norwich",
+     "Newcastle",
+     "Crystal Palace",
+     "Southampton",
+     "Watford"
+    ]
+   },
+   "cups": [
+    {
+     "name": "FA Cup",
+     "winner": "Liverpool",
+     "picks": {
+      "vicente": "Chelsea",
+      "migas": "Man United"
+     }
+    },
+    {
+     "name": "Carabao Cup",
+     "winner": "Liverpool",
+     "picks": {
+      "vicente": "Arsenal",
+      "migas": "Chelsea"
+     }
+    }
+   ],
+   "updatedAt": "2026-12-19T14:51:55.676Z"
+  }
+ }
+}

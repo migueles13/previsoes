@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Previsões · Vicente vs Migas</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%2317211c'/><rect x='4' y='7' width='12' height='18' fill='%233b8dff'/><rect x='16' y='7' width='12' height='18' fill='%23ffc629'/><rect x='4' y='11' width='24' height='2' fill='%23ecefe6'/><rect x='4' y='19' width='24' height='2' fill='%23ecefe6'/></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-view="geral">
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i></span>
+      <div class="brand-text">
+        <h1>Previsões</h1>
+        <p class="sub" id="matchup">Vicente vs Migas</p>
+      </div>
+    </div>
+    <div class="actions">
+      <label class="season-pick"><span class="sr-only">Época</span><select id="season" title="Época"></select></label>
+      <button id="refresh" class="ghost" title="Descarregar os resultados mais recentes do football-data.co.uk">⟳ Resultados</button>
+      <button id="newSeason" class="ghost" title="Criar uma época nova">＋ Época</button>
+      <span id="updated" class="updated" hidden></span>
+    </div>
+    <nav class="tabs" id="tabs" aria-label="Vistas">
+      <button data-view="geral" class="active">Geral</button>
+      <button data-view="pt"><span class="flag pt"></span>Liga Portugal</button>
+      <button data-view="en"><span class="flag en"></span>Premier League</button>
+      <button data-view="edit"><span class="pen" aria-hidden="true"></span>Previsões</button>
+    </nav>
+  </header>
+  <main id="main"></main>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <footer>Menos pontos ganha: cada posição falhada conta um ponto e cada taça certa desconta 2. Resultados do football-data.co.uk.</footer>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

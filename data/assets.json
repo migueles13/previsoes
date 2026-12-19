@@ -1,0 +1,318 @@
+{
+ "teams": {
+  "Pacos Ferreira": {
+   "zz": "Paços de Ferreira",
+   "logo": "/img/teams/pacos-ferreira.png"
+  },
+  "Benfica": {
+   "zz": "Benfica",
+   "logo": "/img/teams/benfica.png"
+  },
+  "Arouca": {
+   "zz": "FC Arouca",
+   "logo": "/img/teams/arouca.png"
+  },
+  "Belenenses": {
+   "zz": "B SAD",
+   "logo": "/img/teams/belenenses.png"
+  },
+  "Tondela": {
+   "zz": "CD Tondela",
+   "logo": "/img/teams/tondela.png"
+  },
+  "Boavista": {
+   "zz": "Boavista FC",
+   "logo": "/img/teams/boavista.png"
+  },
+  "Moreirense": {
+   "zz": "Moreirense",
+   "logo": "/img/teams/moreirense.png"
+  },
+  "Vizela": {
+   "zz": "FC Vizela",
+   "logo": "/img/teams/vizela.png"
+  },
+  "Maritimo": {
+   "zz": "Marítimo",
+   "logo": "/img/teams/maritimo.png"
+  },
+  "Portimonense": {
+   "zz": "Portimonense",
+   "logo": "/img/teams/portimonense.png"
+  },
+  "Porto": {
+   "zz": "FC Porto",
+   "logo": "/img/teams/porto.png"
+  },
+  "Estoril": {
+   "zz": "Estoril Praia",
+   "logo": "/img/teams/estoril.png"
+  },
+  "Sp Lisbon": {
+   "zz": "Sporting",
+   "logo": "/img/teams/sp-lisbon.png"
+  },
+  "Santa Clara": {
+   "zz": "Santa Clara",
+   "logo": "/img/teams/santa-clara.png"
+  },
+  "Famalicao": {
+   "zz": "FC Famalicão",
+   "logo": "/img/teams/famalicao.png"
+  },
+  "Sp Braga": {
+   "zz": "SC Braga",
+   "logo": "/img/teams/sp-braga.png"
+  },
+  "Guimaraes": {
+   "zz": "Vitória SC",
+   "logo": "/img/teams/guimaraes.png"
+  },
+  "Gil Vicente": {
+   "zz": "Gil Vicente",
+   "logo": "/img/teams/gil-vicente.png"
+  },
+  "Rio Ave": {
+   "zz": "Rio Ave",
+   "logo": "/img/teams/rio-ave.png"
+  },
+  "Casa Pia": {
+   "zz": "Casa Pia AC",
+   "logo": "/img/teams/casa-pia.png"
+  },
+  "Chaves": {
+   "zz": "GD Chaves",
+   "logo": "/img/teams/chaves.png"
+  },
+  "Estrela": {
+   "zz": "Est. Amadora",
+   "logo": "/img/teams/estrela.png"
+  },
+  "Farense": {
+   "zz": "Farense",
+   "logo": "/img/teams/farense.png"
+  },
+  "Nacional": {
+   "zz": "Nacional",
+   "logo": "/img/teams/nacional.png"
+  },
+  "AVS": {
+   "zz": "AFS",
+   "logo": "/img/teams/avs.png"
+  },
+  "Alverca": {
+   "zz": "FC Alverca",
+   "logo": "/img/teams/alverca.png"
+  },
+  "Academico Viseu": {
+   "zz": "Académico",
+   "logo": "/img/teams/academico-viseu.png"
+  },
+  "Arsenal": {
+   "zz": "Arsenal",
+   "logo": "/img/teams/arsenal.png"
+  },
+  "Everton": {
+   "zz": "Everton",
+   "logo": "/img/teams/everton.png"
+  },
+  "Brentford": {
+   "zz": "Brentford",
+   "logo": "/img/teams/brentford.png"
+  },
+  "Leeds": {
+   "zz": "Leeds United",
+   "logo": "/img/teams/leeds.png"
+  },
+  "Brighton": {
+   "zz": "Brighton & Hove Albion",
+   "logo": "/img/teams/brighton.png"
+  },
+  "West Ham": {
+   "zz": "West Ham",
+   "logo": "/img/teams/west-ham.png"
+  },
+  "Burnley": {
+   "zz": "Burnley",
+   "logo": "/img/teams/burnley.png"
+  },
+  "Newcastle": {
+   "zz": "Newcastle",
+   "logo": "/img/teams/newcastle.png"
+  },
+  "Chelsea": {
+   "zz": "Chelsea",
+   "logo": "/img/teams/chelsea.png"
+  },
+  "Watford": {
+   "zz": "Watford",
+   "logo": "/img/teams/watford.png"
+  },
+  "Crystal Palace": {
+   "zz": "Crystal Palace",
+   "logo": "/img/teams/crystal-palace.png"
+  },
+  "Man United": {
+   "zz": "Manchester United",
+   "logo": "/img/teams/man-united.png"
+  },
+  "Leicester": {
+   "zz": "Leicester City",
+   "logo": "/img/teams/leicester.png"
+  },
+  "Southampton": {
+   "zz": "Southampton",
+   "logo": "/img/teams/southampton.png"
+  },
+  "Liverpool": {
+   "zz": "Liverpool",
+   "logo": "/img/teams/liverpool.png"
+  },
+  "Wolves": {
+   "zz": "Wolverhampton",
+   "logo": "/img/teams/wolves.png"
+  },
+  "Man City": {
+   "zz": "Manchester City",
+   "logo": "/img/teams/man-city.png"
+  },
+  "Aston Villa": {
+   "zz": "Aston Villa",
+   "logo": "/img/teams/aston-villa.png"
+  },
+  "Norwich": {
+   "zz": "Norwich City",
+   "logo": "/img/teams/norwich.png"
+  },
+  "Tottenham": {
+   "zz": "Tottenham",
+   "logo": "/img/teams/tottenham.png"
+  },
+  "Nott'm Forest": {
+   "zz": "Nottingham Forest",
+   "logo": "/img/teams/nott-m-forest.png"
+  },
+  "Bournemouth": {
+   "zz": "Bournemouth",
+   "logo": "/img/teams/bournemouth.png"
+  },
+  "Fulham": {
+   "zz": "Fulham",
+   "logo": "/img/teams/fulham.png"
+  },
+  "Luton": {
+   "zz": "Luton Town",
+   "logo": "/img/teams/luton.png"
+  },
+  "Sheffield United": {
+   "zz": "Sheffield United",
+   "logo": "/img/teams/sheffield-united.png"
+  },
+  "Ipswich": {
+   "zz": "Ipswich Town",
+   "logo": "/img/teams/ipswich.png"
+  },
+  "Sunderland": {
+   "zz": "Sunderland",
+   "logo": "/img/teams/sunderland.png"
+  },
+  "Coventry": {
+   "zz": "Coventry City",
+   "logo": "/img/teams/coventry.png"
+  },
+  "Hull": {
+   "zz": "Hull City",
+   "logo": "/img/teams/hull.png"
+  }
+ },
+ "scorers": {
+  "2021-22": {
+   "pt": {
+    "name": "Darwin Núñez",
+    "goals": 26,
+    "photo": "/img/players/darwin-nunez.png",
+    "zz": "https://www.zerozero.pt/jogador/darwin-nunez/606157"
+   },
+   "en": {
+    "name": "Mohamed Salah",
+    "goals": 23,
+    "photo": "/img/players/mohamed-salah.png",
+    "zz": "https://www.zerozero.pt/jogador/mohamed-salah/207588"
+   }
+  },
+  "2022-23": {
+   "pt": {
+    "name": "Mehdi Taremi",
+    "goals": 22,
+    "photo": "/img/players/mehdi-taremi.png",
+    "zz": "https://www.zerozero.pt/jogador/mehdi-taremi/408631"
+   },
+   "en": {
+    "name": "Erling Haaland",
+    "goals": 36,
+    "photo": "/img/players/erling-haaland.png",
+    "zz": "https://www.zerozero.pt/jogador/erling-haaland/512741"
+   }
+  },
+  "2023-24": {
+   "pt": {
+    "name": "Viktor Gyökeres",
+    "goals": 29,
+    "photo": "/img/players/viktor-gyokeres.png",
+    "zz": "https://www.zerozero.pt/jogador/viktor-gyokeres/473956"
+   },
+   "en": {
+    "name": "Erling Haaland",
+    "goals": 27,
+    "photo": "/img/players/erling-haaland.png",
+    "zz": "https://www.zerozero.pt/jogador/erling-haaland/512741"
+   }
+  },
+  "2024-25": {
+   "pt": {
+    "name": "Viktor Gyökeres",
+    "goals": 39,
+    "photo": "/img/players/viktor-gyokeres.png",
+    "zz": "https://www.zerozero.pt/jogador/viktor-gyokeres/473956"
+   },
+   "en": {
+    "name": "Mohamed Salah",
+    "goals": 29,
+    "photo": "/img/players/mohamed-salah.png",
+    "zz": "https://www.zerozero.pt/jogador/mohamed-salah/207588"
+   }
+  },
+  "2025-26": {
+   "pt": {
+    "name": "Luis Suárez",
+    "goals": 28,
+    "photo": "/img/players/luis-suarez.png",
+    "zz": "https://www.zerozero.pt/jogador/luis-suarez/504173"
+   },
+   "en": {
+    "name": "Erling Haaland",
+    "goals": 27,
+    "photo": "/img/players/erling-haaland.png",
+    "zz": "https://www.zerozero.pt/jogador/erling-haaland/512741"
+   }
+  },
+  "2026-27": {
+   "pt": {
+    "name": "Vangelis Pavlidis",
+    "goals": 16,
+    "photo": "/img/players/vangelis-pavlidis.png",
+    "zz": "https://www.zerozero.pt/jogador/vangelis-pavlidis/459841"
+   },
+   "en": {
+    "name": "Erling Haaland",
+    "goals": 13,
+    "photo": "/img/players/erling-haaland.png",
+    "zz": "https://www.zerozero.pt/jogador/erling-haaland/512741"
+   }
+  }
+ },
+ "leagues": {
+  "pt": "/img/leagues/pt.png",
+  "en": "/img/leagues/en.png"
+ }
+}
