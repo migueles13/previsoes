@@ -5,7 +5,7 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: '17 */2 * * *'   # de 2 em 2 horas
+    - cron: '*/15 * * * *'   # de 15 em 15 minutos
   workflow_dispatch:
 
 permissions:
@@ -30,6 +30,8 @@ jobs:
           node-version: 22
       - name: Gerar o site com os resultados mais recentes
         run: node tools/build-static.js
+        env:
+          FOOTBALL_DATA_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

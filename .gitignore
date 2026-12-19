@@ -3,3 +3,4 @@ data/raw/
 data/zz/
 *.bak
 node_modules/
+football-data.key
