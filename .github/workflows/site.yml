@@ -5,11 +5,12 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: '*/5 * * * *'   # de 5 em 5 minutos (o mínimo que o GitHub deixa)
+    - cron: '*/5 * * * *'   # de 5 em 5 minutos (o GitHub atrasa estes horários; em dias de jogo a corrente abaixo garante os 5 minutos)
   workflow_dispatch:
 
 permissions:
   contents: read
+  actions: write
   pages: write
   id-token: write
 
@@ -37,3 +38,12 @@ jobs:
           path: dist
       - id: deploy
         uses: actions/deploy-pages@v4
+      - name: Em dias de jogo, marcar a próxima atualização para daqui a 5 minutos
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if node tools/games-soon.js; then
+            sleep 240
+            gh workflow run site.yml --ref main
+          fi

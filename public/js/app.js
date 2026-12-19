@@ -293,7 +293,9 @@ function renderLeague(lg) {
   $('#slider').addEventListener('input', (e) => setRound(lg, +e.target.value));
   $('#prev').addEventListener('click', () => setRound(lg, Math.max(1, r - 1)));
   $('#next').addEventListener('click', () => setRound(lg, Math.min(c.rounds, r + 1)));
-  $('#play').addEventListener('click', () => togglePlay(lg));
+  // reage logo ao carregar: durante a reprodução a vista é redesenhada e um clique normal pode perder-se
+  $('#play').addEventListener('pointerdown', (e) => { if (e.button) return; e.preventDefault(); playPressed = true; togglePlay(lg); });
+  $('#play').addEventListener('click', () => { if (playPressed) { playPressed = false; return; } togglePlay(lg); });
   bindFixtures(lg);
 }
 
@@ -302,6 +304,7 @@ function setRound(lg, v) {
   state.round[lg] = v; renderLeague(lg);
   if (focusSlider) $('#slider')?.focus();
 }
+let playPressed = false;
 function togglePlay(lg) {
   if (state.timer) { clearInterval(state.timer); state.timer = null; return renderLeague(lg); }
   const c = calc(lg);
@@ -704,7 +707,7 @@ function eventsHtml(g) {
   if (!g || (!g.g?.length && !g.r?.length)) return '';
   const side = (s) => [
     ...g.g.filter((x) => x[2] === s).map((x) => `<li><i class="ev-goal" aria-label="golo"></i>${esc(x[1])}<small>${x[0]}${x[3] === 'pen' ? ' (pen.)' : x[3] === 'og' ? ' (p.b.)' : ''}</small></li>`),
-    ...g.r.filter((x) => x[2] === s).map((x) => `<li class="red"><i class="ev-red" aria-label="cartão vermelho"></i>${esc(x[1] || 'Cartão vermelho')}<small>${x[0]}</small></li>`),
+    ...g.r.filter((x) => x[2] === s).map((x) => `<li class="red"><i class="ev-red" aria-label="cartão vermelho"></i>${esc(x[1] || 'Expulsão (nome não indicado)')}<small>${x[0]}</small></li>`),
   ].join('');
   return `<div class="ev"><ul class="eh">${side("h")}</ul><ul class="ea">${side("a")}</ul></div>`;
 }
@@ -727,12 +730,38 @@ function fxRow(lg, home, away, { final = null, kick = null, status = null, date 
     ${note}${eventsHtml(g)}</div>`;
 }
 
-// jornada "atual" do calendário: a primeira com jogos por acabar (ou ao vivo)
-function currentMatchday(lg, fx, played) {
-  const live = fx.find((f) => gameOf(lg, f[2], f[3])?.st === 'in');
-  if (live) return live[0];
-  const open = fx.filter((f) => !played.has(f[2] + '|' + f[3]) && f[4] !== 'POSTPONED').map((f) => f[0]);
-  return open.length ? Math.min(...open) : Math.max(...fx.map((f) => f[0]));
+// ---- calendário cronológico: cada jornada mostra os seus jogos e os jogos em atraso marcados para essas datas ----
+const DAY = 864e5;
+// para cada jornada: a janela de datas da maioria dos jogos; jogos a mais de 10 dias dessa data estão "fora de época" (adiados ou remarcados)
+function calendarPlan(fx) {
+  const by = new Map();
+  for (const f of fx) { if (!by.has(f[0])) by.set(f[0], []); by.get(f[0]).push(f); }
+  const plan = new Map();
+  for (const [md, list] of by) {
+    const times = list.map((f) => +new Date(f[1])).sort((x, y) => x - y);
+    const med = times[Math.floor(times.length / 2)];
+    const own = list.filter((f) => Math.abs(+new Date(f[1]) - med) <= 10 * DAY);
+    const ot = own.map((f) => +new Date(f[1]));
+    plan.set(md, { md, own, moved: list.filter((f) => !own.includes(f)), from: Math.min(...ot), to: Math.max(...ot), guests: [] });
+  }
+  // cada jogo em atraso vai para a jornada cujas datas estão mais perto da nova data
+  for (const p of plan.values()) for (const f of p.moved) {
+    const t = +new Date(f[1]);
+    let best = null, dist = Infinity;
+    for (const q of plan.values()) { const d = t < q.from ? q.from - t : t > q.to ? t - q.to : 0; if (d < dist) { dist = d; best = q; } }
+    if (best && best !== p && dist <= 7 * DAY && f[4] !== 'POSTPONED') { best.guests.push(f); f.placed = true; } else p.own.push(Object.assign([...f], { late: true }));
+  }
+  return plan;
+}
+
+// jornada a mostrar: a que tem jogos ao vivo, senão a primeira (por datas) com jogos por acabar
+function currentMatchday(lg, plan, played) {
+  const all = [...plan.values()].sort((x, y) => x.from - y.from);
+  const games = (p) => [...p.own, ...p.guests];
+  const live = all.find((p) => games(p).some((f) => gameOf(lg, f[2], f[3])?.st === 'in'));
+  if (live) return live.md;
+  const open = all.find((p) => p.own.some((f) => !f.late && !played.has(f[2] + '|' + f[3]) && f[4] !== 'POSTPONED'));
+  return (open || all.at(-1)).md;
 }
 
 function fixturesCard(lg, c, r) {
@@ -744,20 +773,33 @@ function fixturesCard(lg, c, r) {
     return `<h2>Jogos da jornada ${r}<span class="hint">${games.length} ${games.length === 1 ? 'jogo' : 'jogos'}</span></h2>
       <div class="fixtures">${games.map((m) => fxRow(lg, m.home, m.away, { final: [m.hg, m.ag], date: m.date })).join('') || '<div class="empty">Sem jogos</div>'}</div>`;
   }
-  const mds = [...new Set(fx.map((f) => f[0]))].sort((x, y) => x - y);
+  const plan = calendarPlan(fx);
+  const mds = [...plan.keys()].sort((x, y) => x - y);
   state.md ||= {};
-  const md = state.md[lg] ??= currentMatchday(lg, fx, new Set(results.keys()));
-  const games = fx.filter((f) => f[0] === md).sort((x, y) => x[1].localeCompare(y[1]));
-  const done = games.filter((f) => results.has(f[2] + '|' + f[3])).length;
-  const live = games.filter((f) => !results.has(f[2] + '|' + f[3]) && gameOf(lg, f[2], f[3])?.st === 'in').length;
+  const md = state.md[lg] ??= currentMatchday(lg, plan, new Set(results.keys()));
+  const p = plan.get(md);
+  // por ordem cronológica: jogos da jornada + jogos de outras jornadas em atraso nestas datas
+  const rows = [...p.own.map((f) => ({ f, tag: f.late ? 'late' : '' })), ...p.guests.map((f) => ({ f, tag: 'guest' }))]
+    .sort((x, y) => x.f[1].localeCompare(y.f[1]));
+  const ownGames = p.own.filter((f) => !f.late);
+  const done = rows.filter(({ f }) => results.has(f[2] + '|' + f[3])).length;
+  const live = rows.filter(({ f }) => !results.has(f[2] + '|' + f[3]) && gameOf(lg, f[2], f[3])?.st === 'in').length;
+  const away = p.moved.filter((f) => f.placed);
+  const span = `${new Date(p.from).toLocaleDateString('pt-PT', { day: 'numeric', month: 'short' })}${p.to - p.from > DAY ? ' a ' + new Date(p.to).toLocaleDateString('pt-PT', { day: 'numeric', month: 'short' }) : ''}`;
+  const row = ({ f, tag }) => {
+    const m = results.get(f[2] + '|' + f[3]);
+    const label = tag === 'guest' ? `<span class="fx-tag">Jornada ${f[0]}, em atraso</span>` : tag === 'late' ? `<span class="fx-tag">Em atraso</span>` : '';
+    return label + fxRow(lg, f[2], f[3], { final: m ? [m.hg, m.ag] : null, kick: f[1], status: f[4] });
+  };
   return `<h2 class="cal-head">Calendário
       <span class="md-nav">
-        <button class="icon-btn sm" data-md="${md - 1}" ${md <= mds[0] ? 'disabled' : ''} aria-label="Jornada anterior">${ICON.prev}</button>
+        <button class="icon-btn sm" data-md="${mds[mds.indexOf(md) - 1] ?? ''}" ${md <= mds[0] ? 'disabled' : ''} aria-label="Jornada anterior">${ICON.prev}</button>
         <select class="md-pick" aria-label="Jornada do calendário">${mds.map((x) => `<option value="${x}" ${x === md ? 'selected' : ''}>Jornada ${x}</option>`).join('')}</select>
-        <button class="icon-btn sm" data-md="${md + 1}" ${md >= mds.at(-1) ? 'disabled' : ''} aria-label="Jornada seguinte">${ICON.next}</button>
+        <button class="icon-btn sm" data-md="${mds[mds.indexOf(md) + 1] ?? ''}" ${md >= mds.at(-1) ? 'disabled' : ''} aria-label="Jornada seguinte">${ICON.next}</button>
       </span></h2>
-    <p class="cal-sum">${live ? `<b class="live-dot">${live} ao vivo</b>` : ''}${done} de ${games.length} jogos acabados${mds.length ? `, ${mds.at(-1)} jornadas na época` : ''}</p>
-    <div class="fixtures">${games.map((f) => { const m = results.get(f[2] + '|' + f[3]); return fxRow(lg, f[2], f[3], { final: m ? [m.hg, m.ag] : null, kick: f[1], status: f[4] }); }).join('')}</div>`;
+    <p class="cal-sum">${live ? `<b class="live-dot">${live} ao vivo</b>` : ''}${span}: ${done} de ${rows.length} jogos acabados${p.guests.length ? `, inclui ${p.guests.length} em atraso` : ''}</p>
+    <div class="fixtures">${rows.map(row).join('')}</div>
+    ${away.length ? `<p class="cal-moved">${away.length === 1 ? 'Um jogo desta jornada passou' : away.length + ' jogos desta jornada passaram'} para outra data: ${away.map((f) => `${team(f[2]).name}–${team(f[3]).name} (${fmtKick(f[1])})`).join('; ')}.</p>` : ''}`;
 }
 
 function bindFixtures(lg) {
@@ -845,6 +887,12 @@ async function pollLive() {
         }
       }
       if (changed && state.view !== 'edit') { state.calc = {}; render(); }
+      const u = $('#updated');
+      if (soon) {
+        u.hidden = false; u.classList.add('is-live');
+        u.textContent = 'Ao vivo, verificado às ' + new Date().toLocaleTimeString('pt-PT', { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+        u.title = 'Há jogos agora: os resultados são verificados de 30 em 30 segundos';
+      } else if (u.classList.contains('is-live')) { u.classList.remove('is-live'); if (state.meta.builtAt && STATIC) showUpdated(); else u.hidden = true; }
     }
   } catch {}
   liveTimer = setTimeout(pollLive, soon ? 30000 : 300000);
