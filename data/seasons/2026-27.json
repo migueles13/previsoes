@@ -973,7 +973,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-19T14:20:36.418Z",
+   "updatedAt": "2026-12-19T15:33:44.685Z",
    "scorer": {
     "winner": null,
     "picks": {
@@ -2055,6 +2055,13 @@
      "away": "Tottenham",
      "hg": 2,
      "ag": 0
+    },
+    {
+     "date": "2026-12-19",
+     "home": "Brentford",
+     "away": "Newcastle",
+     "hg": 1,
+     "ag": 4
     }
    ],
    "predictions": {
@@ -2121,7 +2128,7 @@
      }
     }
    ],
-   "updatedAt": "2026-12-19T14:20:36.630Z",
+   "updatedAt": "2026-12-19T15:33:45.125Z",
    "scorer": {
     "winner": null,
     "picks": {
