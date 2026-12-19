@@ -534,3 +534,7 @@ body.static #refresh, body.static #newSeason, body.static .tabs button[data-view
 .live-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 0 28px; }
 .live-item { display: grid; grid-template-columns: auto 1fr; align-items: start; gap: 10px; cursor: pointer; }
 .live-item > .lg-logo, .live-item > .flag { margin-top: 13px; }
+.live-note { display: block; margin-top: 4px; font-size: 13px; color: var(--chalk-dim); font-weight: 400; }
+.live-note .live-dot { margin-right: 6px; }
+.live-dot.sm { font-size: 11px; margin-left: 8px; white-space: nowrap; }
+.live-dot.sm::before { width: 6px; height: 6px; margin-right: 4px; }

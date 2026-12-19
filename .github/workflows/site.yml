@@ -5,7 +5,7 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: '*/15 * * * *'   # de 15 em 15 minutos
+    - cron: '*/5 * * * *'   # de 5 em 5 minutos (o mínimo que o GitHub deixa)
   workflow_dispatch:
 
 permissions:

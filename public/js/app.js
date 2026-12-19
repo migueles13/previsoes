@@ -80,8 +80,9 @@ function calc(lg) {
   if (state.calc[lg]) return state.calc[lg];
   const league = state.season.leagues[lg];
   if (!league) return null;
-  const s = leagueSeries(league, players(), TIEBREAK[lg]);
-  const out = { league, ...s, bonus: Object.fromEntries(players().map((p) => [p.id, cupBonus(league, p.id, state.season.cupBonus)])) };
+  const extra = liveExtra(lg, league);
+  const s = leagueSeries(extra.length ? { ...league, matches: [...league.matches, ...extra] } : league, players(), TIEBREAK[lg]);
+  const out = { league, ...s, live: extra.filter((m) => m.live), bonus: Object.fromEntries(players().map((p) => [p.id, cupBonus(league, p.id, state.season.cupBonus)])) };
   // estatísticas: jornadas à frente, maior vantagem
   out.led = Object.fromEntries(players().map((p) => [p.id, 0]));
   out.maxLead = Object.fromEntries(players().map((p) => [p.id, { gap: 0, round: 0 }]));
@@ -140,7 +141,7 @@ function renderGeral() {
   }
   const finished = leagues.every((lg) => { const c = calc(lg); return c.rounds && c.rounds === totalRounds(c.league); });
   let html = scoreboard(totals, {
-    label: `Época ${state.season.label}, ${finished ? 'classificação final' : 'até agora'}`,
+    label: `Época ${state.season.label}, ${finished ? 'classificação final' : 'até agora'}` + liveNote(leagues.map(calc)),
     detail: Object.fromEntries(Object.entries(detail).map(([k, v]) => [k, v.join('')])),
   });
 
@@ -151,7 +152,7 @@ function renderGeral() {
     const best = Math.min(...Object.values(vals));
     const lead = Object.values(vals).filter((v) => v === best).length === 1 ? best : null;
     return `<section class="card league-card" data-go="${lg}" tabindex="0" role="link" aria-label="Abrir ${info.name}">
-      <h2>${leagueMark(lg)}${info.name}<span class="open">${c.rounds ? `Jornada ${c.rounds} de ${tot}` : 'Sem jogos'}</span></h2>
+      <h2>${leagueMark(lg)}${info.name}${c.live?.length ? `<span class="live-dot sm">${c.live.length} ao vivo</span>` : ''}<span class="open">${c.rounds ? `Jornada ${c.rounds} de ${tot}` : 'Sem jogos'}</span></h2>
       <div class="progress"><i style="width:${(c.rounds / tot) * 100}%"></i></div>
       <div class="spark" data-spark="${lg}"></div>
       ${scorerCard(lg, c, true)}
@@ -221,13 +222,14 @@ function renderLeague(lg) {
     return [p.id, parts.map((x) => `<span>${x}</span>`).join('')];
   }));
 
+  const liveIds = liveTeams(c);
   const fixtures = c.rounded.filter((m) => m.round === r);
   const n = c.league.teams.length;
   const [a, b] = players();
   const pct = c.rounds > 1 ? ((r - 1) / (c.rounds - 1)) * 100 : 100;
 
   main.innerHTML = `
-    ${scoreboard(totals, { label: `${info.name}, jornada ${r}${isLast && r === totalRounds(c.league) ? ' (final)' : ''}`, detail })}
+    ${scoreboard(totals, { label: `${info.name}, jornada ${r}${isLast && r === totalRounds(c.league) ? ' (final)' : ''}` + (isLast ? liveNote([c]) : ''), detail })}
     <section class="card round-bar accent">
       <button class="icon-btn" id="prev" title="Jornada anterior" aria-label="Jornada anterior">${ICON.prev}</button>
       <button class="icon-btn play ${state.timer ? 'on' : ''}" id="play" title="${state.timer ? 'Parar' : 'Ver a época a passar'}" aria-label="${state.timer ? 'Parar' : 'Reproduzir a época'}">${state.timer ? ICON.pause : ICON.play}</button>
@@ -262,7 +264,7 @@ function renderLeague(lg) {
           <thead><tr><th class="num">#</th><th>Equipa</th><th class="num">J</th><th class="num">DG</th><th class="num">Pts</th><th class="col-form">Forma</th>
             ${players().map((p) => `<th class="num" style="color:${p.color}">${p.name}</th>`).join('')}</tr></thead>
           <tbody>${table.map((t) => `<tr class="${zoneClass(lg, t.pos, n)}">
-            <td class="num pos">${t.pos}</td><td>${teamCell(t.id)}</td>
+            <td class="num pos">${t.pos}</td><td>${teamCell(t.id)}${isLast && liveIds.has(t.id) ? '<span class="live-dot sm" title="Está a jogar agora">ao vivo</span>' : ''}</td>
             <td class="num">${t.p}</td><td class="num">${t.gd > 0 ? '+' : ''}${t.gd}</td><td class="num"><b>${t.pts}</b></td>
             <td class="col-form"><div class="form">${t.form.map((f) => `<span class="${f}">${f}</span>`).join('')}</div></td>
             ${players().map((p) => { const x = predPos[p.id][t.id]; return `<td class="num">${x ? errChip(x) : '—'}</td>`; }).join('')}
@@ -600,6 +602,7 @@ async function loadSeason(id) {
   state.calc = {}; state.round = {}; state.md = {}; state.draft = null; state.dirty = false; state.intro = true;
   localStorage.setItem('season', id);
   render();
+  if (typeof pollLive === 'function') setTimeout(pollLive, 0);
 }
 
 async function loadSeasons(selectId) {
@@ -671,7 +674,7 @@ await loadSeasons();
 function showUpdated() {
   const u = $('#updated'); u.hidden = false;
   u.textContent = 'Atualizado às ' + new Date(state.meta.builtAt).toLocaleTimeString('pt-PT', { hour: '2-digit', minute: '2-digit' });
-  u.title = 'Os resultados atualizam-se sozinhos de 15 em 15 minutos; esta página vai buscá-los sem precisares de recarregar';
+  u.title = 'Os jogos ao vivo atualizam-se de 30 em 30 segundos; o resto de 5 em 5 minutos, sem precisares de recarregar';
 }
 if (STATIC && state.meta.builtAt) {
   showUpdated();
@@ -776,5 +779,74 @@ function liveStrip() {
     }
   }
   if (!rows.length) return '';
-  return `<section class="card live-card"><h2><span class="live-dot">Ao vivo</span><span class="hint">atualiza de 15 em 15 minutos</span></h2><div class="live-list">${rows.join('')}</div></section>`;
+  return `<section class="card live-card"><h2><span class="live-dot">Ao vivo</span><span class="hint">atualiza de 30 em 30 segundos; os pontos já contam estes resultados</span></h2><div class="live-list">${rows.join('')}</div></section>`;
 }
+
+// ---------- ao vivo: jogos a decorrer contam já para os pontos ----------
+// jogos que ainda não estão nos resultados oficiais: a decorrer (live) ou acabados há pouco
+function liveExtra(lg, league) {
+  const games = state.events?.[lg]?.games;
+  if (!games || !state.events[lg].fixtures) return [];
+  const have = new Set(league.matches.filter((m) => m.hg !== null).map((m) => m.home + '|' + m.away));
+  const teams = new Set(league.teams);
+  const today = new Date().toISOString().slice(0, 10);
+  const out = [];
+  for (const [k, g] of Object.entries(games)) {
+    if (have.has(k) || !g.s || (g.st !== 'in' && g.st !== 'post')) continue;
+    const [home, away] = k.split('|');
+    if (teams.has(home) && teams.has(away)) out.push({ date: today, home, away, hg: g.s[0], ag: g.s[1], live: g.st === 'in' });
+  }
+  return out;
+}
+const liveTeams = (c) => new Set((c?.live || []).flatMap((m) => [m.home, m.away]));
+function liveNote(list) {
+  const n = list.reduce((a, c) => a + (c?.live?.length || 0), 0);
+  return n ? `<span class="live-note"><span class="live-dot">Ao vivo</span>conta ${n === 1 ? 'o jogo que está' : `os ${n} jogos que estão`} a decorrer, pode mudar a cada golo</span>` : '';
+}
+
+// a página vai buscar os jogos a decorrer diretamente à ESPN (de 30 em 30 segundos quando há jogos)
+const ESPN_LG = { pt: 'por.1', en: 'eng.1' };
+function parseEspn(e, ids) {
+  const c = e.competitions?.[0];
+  if (!c) return null;
+  const H = c.competitors.find((x) => x.homeAway === 'home'), A = c.competitors.find((x) => x.homeAway === 'away');
+  const home = ids[H?.team?.id], away = ids[A?.team?.id];
+  if (!home || !away) return null;
+  const side = (id) => (String(id) === String(H.team.id) ? 'h' : 'a');
+  const g = [], r = [];
+  for (const d of c.details || []) {
+    const who = d.athletesInvolved?.[0]?.displayName || '', min = d.clock?.displayValue || '';
+    if (d.scoringPlay) g.push([min, who, side(d.team?.id), d.ownGoal ? 'og' : d.penaltyKick ? 'pen' : '']);
+    else if (d.redCard) r.push([min, who, side(d.team?.id)]);
+  }
+  const st = c.status?.type?.state || 'pre';
+  const game = { st, s: st === 'pre' ? null : [Number(H.score), Number(A.score)], g, r };
+  if (st === 'in') game.clock = c.status.type.shortDetail || c.status.displayClock;
+  return { key: home + '|' + away, game, kick: e.date };
+}
+let liveTimer = null;
+async function pollLive() {
+  clearTimeout(liveTimer);
+  let soon = false;
+  try {
+    if (state.mode !== 'all' && state.season && state.events) {
+      let changed = false;
+      for (const lg of Object.keys(ESPN_LG)) {
+        const L = state.events[lg];
+        if (!L?.ids || !L.fixtures) continue;
+        const j = await fetch(`https://site.api.espn.com/apis/site/v2/sports/soccer/${ESPN_LG[lg]}/scoreboard`).then((r) => r.json());
+        for (const e of j.events || []) {
+          const x = parseEspn(e, L.ids);
+          if (!x) continue;
+          if (x.game.st === 'in' || Math.abs(new Date(x.kick) - Date.now()) < 3 * 3600e3) soon = true;
+          const old = L.games[x.key];
+          if (old?.st === 'post' && x.game.st !== 'post') continue;
+          if (JSON.stringify(old) !== JSON.stringify(x.game)) { L.games[x.key] = x.game; changed = true; }
+        }
+      }
+      if (changed && state.view !== 'edit') { state.calc = {}; render(); }
+    }
+  } catch {}
+  liveTimer = setTimeout(pollLive, soon ? 30000 : 300000);
+}
+pollLive();
