@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 import { exec } from 'node:child_process';
 import { refreshSeason } from './lib/refresh.js';
 import { schedulePublish } from './lib/publish.js';
+import { refreshEvents, readEvents } from './lib/events.js';
 import { TEAMS, LEAGUES } from './lib/teams.js';
 
 const root = path.dirname(fileURLToPath(import.meta.url));
@@ -46,6 +47,7 @@ const server = http.createServer(async (req, res) => {
         const assets = fs.existsSync(assetsFile) ? JSON.parse(fs.readFileSync(assetsFile, 'utf8')) : {};
         return send(res, 200, { teams: TEAMS, leagues: LEAGUES, assets });
       }
+      if (req.method === 'GET' && parts[1] === 'events' && validId(parts[2])) return send(res, 200, readEvents(parts[2]));
       if (parts[1] === 'seasons') {
         const id = parts[2];
         if (!id && req.method === 'GET') {
@@ -86,6 +88,7 @@ const server = http.createServer(async (req, res) => {
         if (req.method === 'POST' && parts[3] === 'refresh') {
           const season = readSeason(id);
           const report = await refreshSeason(season);
+          try { report.detalhes = await refreshEvents(season); } catch (e) { console.log('[detalhes] ' + e.message); }
           writeSeason(season);
           return send(res, 200, { season, report });
         }

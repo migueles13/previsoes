@@ -23,7 +23,7 @@ const ICON = {
 // ---------- util ----------
 // No site publicado (GitHub Pages) não há servidor: os dados vêm de ficheiros e não se pode gravar
 const STATIC = !!window.STATIC_SITE;
-const staticUrl = (url) => url === '/api/meta' ? 'data/meta.json' : url === '/api/seasons' ? 'data/seasons.json' : url.replace(/^\/api\/seasons\/([\w-]+)$/, 'data/seasons/$1.json');
+const staticUrl = (url) => url === '/api/meta' ? 'data/meta.json' : url === '/api/seasons' ? 'data/seasons.json' : url.startsWith('/api/events/') ? url.replace('/api/events/', 'data/events/') + '.json' : url.replace(/^\/api\/seasons\/([\w-]+)$/, 'data/seasons/$1.json');
 const api = async (url, opts = {}) => {
   if (STATIC && opts.method) throw new Error('No link partilhado só se pode ver. As alterações fazem-se na app do computador.');
   const res = STATIC ? await fetch(staticUrl(url), { cache: 'no-cache' }) : await fetch(url, { headers: { 'Content-Type': 'application/json' }, ...opts });
@@ -144,6 +144,7 @@ function renderGeral() {
     detail: Object.fromEntries(Object.entries(detail).map(([k, v]) => [k, v.join('')])),
   });
 
+  html += liveStrip();
   html += `<div class="league-grid">` + leagues.map((lg) => {
     const c = calc(lg); const info = state.meta.leagues[lg]; const tot = totalRounds(c.league);
     const vals = Object.fromEntries(players().map((p) => [p.id, (c.series[p.id][c.rounds - 1] ?? 0) + c.bonus[p.id]]));
@@ -275,12 +276,7 @@ function renderLeague(lg) {
         <div class="legend-err">Erro:<span class="err e0"><i class="tick"></i></span>certeiro<span class="err e1">+1</span><span class="err e2">+2</span><span class="err e3">+3 a +5</span>cartão amarelo<span class="err e4">+6 ou mais</span>cartão vermelho</div>
       </section>
       <section class="card">
-        <h2>Jogos da jornada ${r}<span class="hint">${fixtures.length} ${fixtures.length === 1 ? 'jogo' : 'jogos'}</span></h2>
-        <div class="fixtures">${fixtures.map((m) => `<div class="fx ${m.hg > m.ag ? 'lw' : m.hg < m.ag ? 'rw' : ''}">
-          <span class="h"><span class="nm">${team(m.home).name}</span>${badge(m.home)}</span>
-          <span class="sc" aria-label="${m.hg} a ${m.ag}"><span class="${m.hg > m.ag ? 'w' : ''}">${m.hg}</span><span class="${m.ag > m.hg ? 'w' : ''}">${m.ag}</span></span>
-          <span class="a">${badge(m.away)}<span class="nm">${team(m.away).name}</span></span>
-          <span class="date">${fmtDate(m.date)}</span></div>`).join('') || '<div class="empty">Sem jogos</div>'}</div>
+        ${fixturesCard(lg, c, r)}
         ${(c.league.cups || []).length || c.league.scorer || topScorer(lg) ? `<h3>Taças e melhor marcador</h3><div class="trophies">
           ${(c.league.cups || []).map((cup) => `<div class="trophy">
             <span class="tn">${cup.name}</span>
@@ -296,6 +292,7 @@ function renderLeague(lg) {
   $('#prev').addEventListener('click', () => setRound(lg, Math.max(1, r - 1)));
   $('#next').addEventListener('click', () => setRound(lg, Math.min(c.rounds, r + 1)));
   $('#play').addEventListener('click', () => togglePlay(lg));
+  bindFixtures(lg);
 }
 
 function setRound(lg, v) {
@@ -599,7 +596,8 @@ function render() {
 
 async function loadSeason(id) {
   state.season = await api(`/api/seasons/${id}`);
-  state.calc = {}; state.round = {}; state.draft = null; state.dirty = false; state.intro = true;
+  state.events = await api(`/api/events/${id}`).catch(() => null);
+  state.calc = {}; state.round = {}; state.md = {}; state.draft = null; state.dirty = false; state.intro = true;
   localStorage.setItem('season', id);
   render();
 }
@@ -668,3 +666,115 @@ if (STATIC) {
   }
 }
 await loadSeasons();
+
+// site partilhado: vê de minuto a minuto se há dados novos e atualiza sem recarregar a página
+function showUpdated() {
+  const u = $('#updated'); u.hidden = false;
+  u.textContent = 'Atualizado às ' + new Date(state.meta.builtAt).toLocaleTimeString('pt-PT', { hour: '2-digit', minute: '2-digit' });
+  u.title = 'Os resultados atualizam-se sozinhos de 15 em 15 minutos; esta página vai buscá-los sem precisares de recarregar';
+}
+if (STATIC && state.meta.builtAt) {
+  showUpdated();
+  setInterval(async () => {
+    try {
+      const meta = await api('/api/meta');
+      if (meta.builtAt === state.meta.builtAt) return;
+      state.meta = meta; showUpdated();
+      if (state.mode === 'all') { state.all = null; return enterAll(); }
+      if (!state.season || state.view === 'edit') return;
+      state.season = await api(`/api/seasons/${state.season.id}`);
+      state.events = await api(`/api/events/${state.season.id}`).catch(() => state.events);
+      state.calc = {};
+      render();
+    } catch {}
+  }, 60000);
+}
+
+// ---------- calendário, ao vivo, marcadores e vermelhos (data/events) ----------
+function gameOf(lg, home, away) { return state.events?.[lg]?.games?.[home + '|' + away] || null; }
+function fmtKick(iso) { return new Date(iso).toLocaleString('pt-PT', { weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }); }
+function fmtDay(iso) { return new Date(iso).toLocaleDateString('pt-PT', { weekday: 'long', day: 'numeric', month: 'long' }); }
+function liveClock(g) { return (/^HT$|half/i.test(g.clock || '') ? 'Intervalo' : (g.clock || 'Ao vivo').replace(/^FT$/, 'Final')); }
+function esc(s) { return String(s).replace(/[&<>"]/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch])); }
+
+function eventsHtml(g) {
+  if (!g || (!g.g?.length && !g.r?.length)) return '';
+  const side = (s) => [
+    ...g.g.filter((x) => x[2] === s).map((x) => `<li><i class="ev-goal" aria-label="golo"></i>${esc(x[1])}<small>${x[0]}${x[3] === 'pen' ? ' (pen.)' : x[3] === 'og' ? ' (p.b.)' : ''}</small></li>`),
+    ...g.r.filter((x) => x[2] === s).map((x) => `<li class="red"><i class="ev-red" aria-label="cartão vermelho"></i>${esc(x[1] || 'Cartão vermelho')}<small>${x[0]}</small></li>`),
+  ].join('');
+  return `<div class="ev"><ul class="eh">${side("h")}</ul><ul class="ea">${side("a")}</ul></div>`;
+}
+
+// uma linha de jogo: resultado final, ao vivo (com o minuto) ou a hora do jogo
+function fxRow(lg, home, away, { final = null, kick = null, status = null, date = null } = {}) {
+  const g = gameOf(lg, home, away);
+  let score = final, cls = '', note = '';
+  if (!score && g?.st === 'in') { score = g.s; cls = 'live'; note = `<span class="live-tag">${liveClock(g)}</span>`; }
+  else if (!score && g?.st === 'post') score = g.s;
+  if (score) {
+    cls += score[0] > score[1] ? ' lw' : score[0] < score[1] ? ' rw' : '';
+    if (!note) note = `<span class="date">${date ? fmtDate(date) : kick ? fmtKick(kick) : ''}</span>`;
+  } else note = `<span class="date">${status === 'POSTPONED' ? 'Adiado' : kick ? fmtDay(kick) : ''}</span>`;
+  const mid = score
+    ? `<span class="sc" aria-label="${score[0]} a ${score[1]}"><span class="${score[0] > score[1] ? 'w' : ''}">${score[0]}</span><span class="${score[1] > score[0] ? 'w' : ''}">${score[1]}</span></span>`
+    : `<span class="sc vs"><span>${kick ? new Date(kick).toLocaleTimeString('pt-PT', { hour: '2-digit', minute: '2-digit' }) : '–'}</span></span>`;
+  return `<div class="fx ${cls}">
+    <span class="h"><span class="nm">${team(home).name}</span>${badge(home)}</span>${mid}<span class="a">${badge(away)}<span class="nm">${team(away).name}</span></span>
+    ${note}${eventsHtml(g)}</div>`;
+}
+
+// jornada "atual" do calendário: a primeira com jogos por acabar (ou ao vivo)
+function currentMatchday(lg, fx, played) {
+  const live = fx.find((f) => gameOf(lg, f[2], f[3])?.st === 'in');
+  if (live) return live[0];
+  const open = fx.filter((f) => !played.has(f[2] + '|' + f[3]) && f[4] !== 'POSTPONED').map((f) => f[0]);
+  return open.length ? Math.min(...open) : Math.max(...fx.map((f) => f[0]));
+}
+
+function fixturesCard(lg, c, r) {
+  const fx = state.events?.[lg]?.fixtures;
+  const results = new Map(c.league.matches.filter((m) => m.hg !== null).map((m) => [m.home + '|' + m.away, m]));
+  if (!fx?.length) {
+    // épocas antigas: jogos da jornada calculada, com marcadores e vermelhos
+    const games = c.rounded.filter((m) => m.round === r);
+    return `<h2>Jogos da jornada ${r}<span class="hint">${games.length} ${games.length === 1 ? 'jogo' : 'jogos'}</span></h2>
+      <div class="fixtures">${games.map((m) => fxRow(lg, m.home, m.away, { final: [m.hg, m.ag], date: m.date })).join('') || '<div class="empty">Sem jogos</div>'}</div>`;
+  }
+  const mds = [...new Set(fx.map((f) => f[0]))].sort((x, y) => x - y);
+  state.md ||= {};
+  const md = state.md[lg] ??= currentMatchday(lg, fx, new Set(results.keys()));
+  const games = fx.filter((f) => f[0] === md).sort((x, y) => x[1].localeCompare(y[1]));
+  const done = games.filter((f) => results.has(f[2] + '|' + f[3])).length;
+  const live = games.filter((f) => !results.has(f[2] + '|' + f[3]) && gameOf(lg, f[2], f[3])?.st === 'in').length;
+  return `<h2 class="cal-head">Calendário
+      <span class="md-nav">
+        <button class="icon-btn sm" data-md="${md - 1}" ${md <= mds[0] ? 'disabled' : ''} aria-label="Jornada anterior">${ICON.prev}</button>
+        <select class="md-pick" aria-label="Jornada do calendário">${mds.map((x) => `<option value="${x}" ${x === md ? 'selected' : ''}>Jornada ${x}</option>`).join('')}</select>
+        <button class="icon-btn sm" data-md="${md + 1}" ${md >= mds.at(-1) ? 'disabled' : ''} aria-label="Jornada seguinte">${ICON.next}</button>
+      </span></h2>
+    <p class="cal-sum">${live ? `<b class="live-dot">${live} ao vivo</b>` : ''}${done} de ${games.length} jogos acabados${mds.length ? `, ${mds.at(-1)} jornadas na época` : ''}</p>
+    <div class="fixtures">${games.map((f) => { const m = results.get(f[2] + '|' + f[3]); return fxRow(lg, f[2], f[3], { final: m ? [m.hg, m.ag] : null, kick: f[1], status: f[4] }); }).join('')}</div>`;
+}
+
+function bindFixtures(lg) {
+  const card = $('.cal-head')?.closest('.card');
+  if (!card) return;
+  const go = (v) => { state.md[lg] = v; render(); };
+  card.querySelectorAll('[data-md]').forEach((b) => b.addEventListener('click', () => go(+b.dataset.md)));
+  card.querySelector('.md-pick')?.addEventListener('change', (e) => go(+e.target.value));
+}
+
+// faixa "ao vivo" no topo da vista Geral
+function liveStrip() {
+  const rows = [];
+  for (const lg of ['pt', 'en']) {
+    for (const [k, g] of Object.entries(state.events?.[lg]?.games || {})) {
+      if (g.st !== 'in') continue;
+      const [home, away] = k.split('|');
+      rows.push(`<div class="live-item" data-go="${lg}">${leagueMark(lg)}${fxRow(lg, home, away)}</div>`);
+    }
+  }
+  if (!rows.length) return '';
+  return `<section class="card live-card"><h2><span class="live-dot">Ao vivo</span><span class="hint">atualiza de 15 em 15 minutos</span></h2><div class="live-list">${rows.join('')}</div></section>`;
+}

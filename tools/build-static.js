@@ -6,6 +6,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { TEAMS, LEAGUES } from '../lib/teams.js';
 import { refreshSeason } from '../lib/refresh.js';
+import { refreshEvents, readEvents } from '../lib/events.js';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dist = path.join(root, 'dist');
@@ -28,6 +29,11 @@ for (const f of fs.readdirSync(path.join(root, 'data/seasons')).filter((x) => x.
     const report = await refreshSeason(season);
     console.log(`${season.id}: ` + Object.entries(report).map(([lg, r]) => `${lg} ${r.ok ? r.jogos + ' jogos' : 'erro ' + r.erro}`).join(', '));
   }
+  if (unfinished) {
+    try { console.log(`${season.id} detalhes: ` + JSON.stringify(await refreshEvents(season))); } catch (e) { console.log('detalhes: ' + e.message); }
+  }
+  fs.mkdirSync(path.join(dist, 'data/events'), { recursive: true });
+  fs.writeFileSync(path.join(dist, 'data/events', f), JSON.stringify(readEvents(season.id)));
   fs.writeFileSync(path.join(dist, 'data/seasons', f), JSON.stringify(season));
   list.push({ id: season.id, label: season.label });
 }
